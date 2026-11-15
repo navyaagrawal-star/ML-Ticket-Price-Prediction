@@ -71,3 +71,5 @@ Data validation summary table and check:
 
 ### 4: Exploratory Data Analysis
 -this doesn't have to be too extensive for this project, we don't need a lot of statistics just a basic understanding of distributions and patterns. Mostly I think it will just help us decide what features and models to use
+
+I was thinking we could start with this and then continue to training, testing, validation etc. later! I just didn't want to put too much information right away so it's manageable for us.
