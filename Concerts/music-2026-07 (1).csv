@@ -1,0 +1,1109 @@
+event_id,event,act,category,event_date,venue,city,country,marketplace,day,lowest_price_usd,fees_included,days_before_event
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-14,495,1,11
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-15,481,1,10
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-16,510,1,9
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-17,479,1,8
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-18,479,1,7
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-19,479,1,6
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-20,480,1,5
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-21,510,1,4
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-22,817,1,3
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-23,814,1,2
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-24,676,1,1
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,HelloTickets,2026-07-25,593,1,0
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,Ticket Squeeze,2026-07-23,648,,2
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,Ticket Squeeze,2026-07-24,538,,1
+sg-17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,TD Garden,Boston,US,Ticket Squeeze,2026-07-25,486,,0
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-14,49,1,11
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-15,49,1,10
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-16,49,1,9
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-17,49,1,8
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-18,49,1,7
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-19,49,1,6
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-20,49,1,5
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-21,44,1,4
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-22,112,1,3
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-23,117,1,2
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-24,117,1,1
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,HelloTickets,2026-07-25,117,1,0
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,Ticket Squeeze,2026-07-23,93,,2
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,Ticket Squeeze,2026-07-24,52,,1
+sg-17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,Paycor Stadium,Cincinnati,US,Ticket Squeeze,2026-07-25,61,,0
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-14,113,1,11
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-15,118,1,10
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-16,118,1,9
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-17,118,1,8
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-18,118,1,7
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-19,112,1,6
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-20,112,1,5
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-21,103,1,4
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-22,132,1,3
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-23,132,1,2
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-24,137,1,1
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,HelloTickets,2026-07-25,135,1,0
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,Ticket Squeeze,2026-07-23,106,,2
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,Ticket Squeeze,2026-07-24,104,,1
+sg-17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,Ball Arena,Denver,US,Ticket Squeeze,2026-07-25,111,,0
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-14,104,1,11
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-15,97,1,10
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-16,89,1,9
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-17,101,1,8
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-18,75,1,7
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-19,95,1,6
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-20,94,1,5
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-21,98,1,4
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-22,120,1,3
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-23,120,1,2
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-24,123,1,1
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,HelloTickets,2026-07-25,124,1,0
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,Ticket Squeeze,2026-07-23,98,,2
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,Ticket Squeeze,2026-07-24,107,,1
+sg-17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,Autzen Stadium,Eugene,US,Ticket Squeeze,2026-07-25,112,,0
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-14,111,1,11
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-15,111,1,10
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-16,111,1,9
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-17,111,1,8
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-18,111,1,7
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-19,111,1,6
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-20,111,1,5
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-21,111,1,4
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-22,159,1,3
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-23,145,1,2
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-24,155,1,1
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,HelloTickets,2026-07-25,155,1,0
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,Ticket Squeeze,2026-07-23,128,,2
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,Ticket Squeeze,2026-07-24,131,,1
+sg-18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,VyStar Veterans Memorial Arena,Jacksonville,US,Ticket Squeeze,2026-07-25,130,,0
+sg-18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,Kia Center,Orlando,US,HelloTickets,2026-07-23,42,1,2
+sg-18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,Kia Center,Orlando,US,HelloTickets,2026-07-24,80,1,1
+sg-18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,Kia Center,Orlando,US,HelloTickets,2026-07-25,70,1,0
+sg-18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,Kia Center,Orlando,US,Ticket Squeeze,2026-07-23,57,,2
+sg-18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,Kia Center,Orlando,US,Ticket Squeeze,2026-07-24,63,,1
+sg-18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,Kia Center,Orlando,US,Ticket Squeeze,2026-07-25,63,,0
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-20,89,1,5
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-21,89,1,4
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-22,121,1,3
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-23,104,1,2
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-24,109,1,1
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-25,112,1,0
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-23,86,,2
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-24,92,,1
+sg-18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-25,99,,0
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-15,45,1,10
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-16,45,1,9
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-17,45,1,8
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-18,72,1,7
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-19,72,1,6
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-20,73,1,5
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-21,73,1,4
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-22,104,1,3
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-23,109,1,2
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-24,138,1,1
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-25,165,1,0
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,Ticket Squeeze,2026-07-23,103,,2
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,Ticket Squeeze,2026-07-24,105,,1
+sg-18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,Freedom Mortgage Pavilion,Camden,US,Ticket Squeeze,2026-07-25,131,,0
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-14,332,1,11
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-15,332,1,10
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-16,332,1,9
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-17,332,1,8
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-18,327,1,7
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-19,327,1,6
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-20,335,1,5
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-21,314,1,4
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-22,411,1,3
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-23,337,1,2
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-24,352,1,1
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,HelloTickets,2026-07-25,318,1,0
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,Ticket Squeeze,2026-07-23,314,,2
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,Ticket Squeeze,2026-07-24,314,,1
+sg-18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,North Charleston Coliseum,North Charleston,US,Ticket Squeeze,2026-07-25,267,,0
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-17,91,1,8
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-18,90,1,7
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-19,99,1,6
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-20,122,1,5
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-21,126,1,4
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-22,134,1,3
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-23,132,1,2
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-24,155,1,1
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,HelloTickets,2026-07-25,196,1,0
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-23,133,,2
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-24,134,,1
+sg-18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-25,184,,0
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-14,114,1,11
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-15,115,1,10
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-16,102,1,9
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-17,109,1,8
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-18,112,1,7
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-19,83,1,6
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-20,110,1,5
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-21,98,1,4
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-22,114,1,3
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-23,134,1,2
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-24,111,1,1
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,HelloTickets,2026-07-25,138,1,0
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,Ticket Squeeze,2026-07-23,105,,2
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,Ticket Squeeze,2026-07-24,89,,1
+sg-18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,Nissan Stadium - 1 Titans Way,Nashville,US,Ticket Squeeze,2026-07-25,117,,0
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-20,59,1,5
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-21,59,1,4
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-22,70,1,3
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-23,70,1,2
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-24,70,1,1
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-25,72,1,0
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-23,78,,2
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-24,67,,1
+sg-18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-25,58,,0
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,HelloTickets,2026-07-20,41,1,5
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,HelloTickets,2026-07-21,37,1,4
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,HelloTickets,2026-07-22,50,1,3
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,HelloTickets,2026-07-23,42,1,2
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,HelloTickets,2026-07-24,44,1,1
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,HelloTickets,2026-07-25,36,1,0
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,Ticket Squeeze,2026-07-23,34,,2
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,Ticket Squeeze,2026-07-24,38,,1
+sg-18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,The Zoo Amphitheatre,Oklahoma City,US,Ticket Squeeze,2026-07-25,55,,0
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,HelloTickets,2026-07-20,91,1,5
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,HelloTickets,2026-07-21,111,1,4
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,HelloTickets,2026-07-22,149,1,3
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,HelloTickets,2026-07-23,115,1,2
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,HelloTickets,2026-07-24,115,1,1
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,HelloTickets,2026-07-25,120,1,0
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,Ticket Squeeze,2026-07-23,103,,2
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,Ticket Squeeze,2026-07-24,106,,1
+sg-18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,Walmart AMP,Rogers,US,Ticket Squeeze,2026-07-25,100,,0
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-14,159,1,11
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-15,165,1,10
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-16,153,1,9
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-17,165,1,8
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-18,168,1,7
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-19,180,1,6
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-20,211,1,5
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-21,216,1,4
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-22,293,1,3
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-23,301,1,2
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-24,193,1,1
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,HelloTickets,2026-07-25,236,1,0
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,Ticket Squeeze,2026-07-23,240,,2
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,Ticket Squeeze,2026-07-24,148,,1
+sg-18206136,Live at Soldier Field,Karol G,Music,2026-07-25,Soldier Field,Chicago,US,Ticket Squeeze,2026-07-25,153,,0
+sg-17700809,Ariana Grande (Rescheduled from 7/24/26),Ariana Grande,Music,2026-07-26,TD Garden,Boston,US,HelloTickets,2026-07-25,752,1,1
+sg-17700809,Ariana Grande (Rescheduled from 7/24/26),Ariana Grande,Music,2026-07-26,TD Garden,Boston,US,HelloTickets,2026-07-26,593,1,0
+sg-17700809,Ariana Grande (Rescheduled from 7/24/26),Ariana Grande,Music,2026-07-26,TD Garden,Boston,US,Ticket Squeeze,2026-07-25,630,,1
+sg-17700809,Ariana Grande (Rescheduled from 7/24/26),Ariana Grande,Music,2026-07-26,TD Garden,Boston,US,Ticket Squeeze,2026-07-26,280,,0
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-14,314,1,12
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-15,296,1,11
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-16,270,1,10
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-17,248,1,9
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-18,270,1,8
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-19,258,1,7
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-20,263,1,6
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-21,256,1,5
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-22,323,1,4
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-23,304,1,3
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-24,493,1,2
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-25,515,1,1
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,HelloTickets,2026-07-26,473,1,0
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-23,236,,3
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-24,403,,2
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-25,433,,1
+sg-17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-26,421,,0
+sg-17896999,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-26,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-24,75,1,2
+sg-17896999,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-26,Freedom Mortgage Pavilion,Camden,US,HelloTickets,2026-07-25,73,1,1
+sg-17896999,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-26,Freedom Mortgage Pavilion,Camden,US,Ticket Squeeze,2026-07-24,59,,2
+sg-17896999,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-26,Freedom Mortgage Pavilion,Camden,US,Ticket Squeeze,2026-07-25,57,,1
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-14,107,1,12
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-15,129,1,11
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-16,129,1,10
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-17,129,1,9
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-18,129,1,8
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-19,129,1,7
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-20,129,1,6
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-21,124,1,5
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-22,137,1,4
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-23,123,1,3
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-24,106,1,2
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-25,145,1,1
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,HelloTickets,2026-07-26,112,1,0
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,Ticket Squeeze,2026-07-23,96,,3
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,Ticket Squeeze,2026-07-24,86,,2
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,Ticket Squeeze,2026-07-25,117,,1
+sg-17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,Ball Arena,Denver,US,Ticket Squeeze,2026-07-26,87,,0
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-20,40,1,6
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-21,38,1,5
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-22,52,1,4
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-23,44,1,3
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-24,45,1,2
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-25,53,1,1
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-23,37,,3
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-24,34,,2
+sg-17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-25,37,,1
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-14,117,1,12
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-15,111,1,11
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-16,111,1,10
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-17,105,1,9
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-18,94,1,8
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-19,94,1,7
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-20,94,1,6
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-21,94,1,5
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-22,138,1,4
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-23,121,1,3
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-24,117,1,2
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-25,112,1,1
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,HelloTickets,2026-07-26,134,1,0
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,Ticket Squeeze,2026-07-23,96,,3
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,Ticket Squeeze,2026-07-24,95,,2
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,Ticket Squeeze,2026-07-25,94,,1
+sg-17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,Pinnacle Bank Arena,Lincoln,US,Ticket Squeeze,2026-07-26,87,,0
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-20,35,1,6
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-21,35,1,5
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-22,55,1,4
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-23,50,1,3
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-24,52,1,2
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-25,47,1,1
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,HelloTickets,2026-07-26,47,1,0
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-23,41,,3
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-24,35,,2
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-25,35,,1
+sg-18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,The Meadows Music Theatre,Hartford,US,Ticket Squeeze,2026-07-26,41,,0
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-14,141,1,12
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-15,148,1,11
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-16,141,1,10
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-17,148,1,9
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-18,148,1,8
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-19,153,1,7
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-20,153,1,6
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-21,158,1,5
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-22,216,1,4
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-23,216,1,3
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-24,217,1,2
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-25,281,1,1
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,HelloTickets,2026-07-26,239,1,0
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,Ticket Squeeze,2026-07-23,180,,3
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,Ticket Squeeze,2026-07-24,173,,2
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,Ticket Squeeze,2026-07-25,179,,1
+sg-18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,Daikin Park,Houston,US,Ticket Squeeze,2026-07-26,190,,0
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-14,99,1,12
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-15,99,1,11
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-16,99,1,10
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-17,99,1,9
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-18,106,1,8
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-19,138,1,7
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-20,138,1,6
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-21,142,1,5
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-22,207,1,4
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-23,193,1,3
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-24,193,1,2
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-25,208,1,1
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,HelloTickets,2026-07-26,208,1,0
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,Ticket Squeeze,2026-07-23,159,,3
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,Ticket Squeeze,2026-07-24,178,,2
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,Ticket Squeeze,2026-07-25,178,,1
+sg-18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,United Center,Chicago,US,Ticket Squeeze,2026-07-26,182,,0
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-20,117,1,6
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-21,117,1,5
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-22,157,1,4
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-23,157,1,3
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-24,157,1,2
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-25,100,1,1
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-26,148,1,0
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-23,95,,3
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-24,92,,2
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-25,86,,1
+sg-18175614,sombr with King Princess,Sombr,Music,2026-07-26,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-26,119,,0
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-21,43,1,6
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-22,55,1,5
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-23,55,1,4
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-24,56,1,3
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-25,56,1,2
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-26,64,1,1
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-27,62,1,0
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-23,46,,4
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-24,49,,3
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-25,49,,2
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-26,52,,1
+sg-17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-27,55,,0
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-14,594,1,13
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-15,586,1,12
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-16,594,1,11
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-17,564,1,10
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-18,597,1,9
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-19,559,1,8
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-20,595,1,7
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-21,556,1,6
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-22,749,1,5
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-23,607,1,4
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-24,645,1,3
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-25,586,1,2
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,HelloTickets,2026-07-26,524,1,1
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,Ticket Squeeze,2026-07-23,623,,4
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,Ticket Squeeze,2026-07-24,513,,3
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,Ticket Squeeze,2026-07-25,466,,2
+sg-18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,Truist Park,Atlanta,US,Ticket Squeeze,2026-07-26,321,,1
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-20,88,1,7
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-21,79,1,6
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-22,95,1,5
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-23,123,1,4
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-24,138,1,3
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-25,204,1,2
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-26,208,1,1
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,HelloTickets,2026-07-27,216,1,0
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-23,97,,4
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-24,112,,3
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-25,167,,2
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-26,166,,1
+sg-18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-27,181,,0
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-14,289,1,14
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-15,260,1,13
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-16,280,1,12
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-17,280,1,11
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-18,267,1,10
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-19,267,1,9
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-20,267,1,8
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-21,262,1,7
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-22,352,1,6
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-23,328,1,5
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-24,329,1,4
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-25,354,1,3
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-26,341,1,2
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-27,343,1,1
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,HelloTickets,2026-07-28,320,1,0
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-23,267,,5
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-24,288,,4
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-25,290,,3
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-26,271,,2
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-27,275,,1
+sg-17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-28,253,,0
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-14,130,1,14
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-15,130,1,13
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-16,130,1,12
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-17,130,1,11
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-18,130,1,10
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-19,128,1,9
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-20,129,1,8
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-21,118,1,7
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-22,162,1,6
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-23,183,1,5
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-24,159,1,4
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-25,176,1,3
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-26,165,1,2
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-27,160,1,1
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,HelloTickets,2026-07-28,135,1,0
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,Ticket Squeeze,2026-07-23,143,,5
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,Ticket Squeeze,2026-07-24,143,,4
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,Ticket Squeeze,2026-07-25,148,,3
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,Ticket Squeeze,2026-07-26,131,,2
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,Ticket Squeeze,2026-07-27,148,,1
+sg-17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,Empower Field at Mile High,Denver,US,Ticket Squeeze,2026-07-28,112,,0
+sg-17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-25,41,1,3
+sg-17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-26,41,1,2
+sg-17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-27,41,1,1
+sg-17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-25,36,,3
+sg-17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-26,36,,2
+sg-17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-27,36,,1
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-17,124,1,11
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-18,124,1,10
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-19,124,1,9
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-20,105,1,8
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-21,105,1,7
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-22,128,1,6
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-23,128,1,5
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-24,128,1,4
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-25,128,1,3
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-26,135,1,2
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-27,135,1,1
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,HelloTickets,2026-07-28,145,1,0
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,Ticket Squeeze,2026-07-23,108,,5
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,Ticket Squeeze,2026-07-24,106,,4
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,Ticket Squeeze,2026-07-25,111,,3
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,Ticket Squeeze,2026-07-26,111,,2
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,Ticket Squeeze,2026-07-27,115,,1
+sg-17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,KFC Yum! Center,Louisville,US,Ticket Squeeze,2026-07-28,113,,0
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,HelloTickets,2026-07-23,80,1,5
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,HelloTickets,2026-07-24,80,1,4
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,HelloTickets,2026-07-25,109,1,3
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,HelloTickets,2026-07-26,111,1,2
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,HelloTickets,2026-07-27,100,1,1
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,HelloTickets,2026-07-28,101,1,0
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,Ticket Squeeze,2026-07-23,66,,5
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,Ticket Squeeze,2026-07-24,72,,4
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,Ticket Squeeze,2026-07-25,87,,3
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,Ticket Squeeze,2026-07-26,81,,2
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,Ticket Squeeze,2026-07-27,79,,1
+sg-18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,PeoplesBank Arena,Hartford,US,Ticket Squeeze,2026-07-28,81,,0
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-14,134,1,14
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-15,134,1,13
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-16,134,1,12
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-17,134,1,11
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-18,134,1,10
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-19,134,1,9
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-20,79,1,8
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-21,79,1,7
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-22,106,1,6
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-23,106,1,5
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-24,106,1,4
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-25,106,1,3
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-26,106,1,2
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-27,106,1,1
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,HelloTickets,2026-07-28,103,1,0
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,Ticket Squeeze,2026-07-23,107,,5
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,Ticket Squeeze,2026-07-24,107,,4
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,Ticket Squeeze,2026-07-25,103,,3
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,Ticket Squeeze,2026-07-26,86,,2
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,Ticket Squeeze,2026-07-27,106,,1
+sg-18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,Rice-Eccles Stadium,Salt Lake City,US,Ticket Squeeze,2026-07-28,86,,0
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-14,243,1,14
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-15,228,1,13
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-16,229,1,12
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-17,216,1,11
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-18,226,1,10
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-19,233,1,9
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-20,233,1,8
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-21,244,1,7
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-22,301,1,6
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-23,247,1,5
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-24,247,1,4
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-25,312,1,3
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-26,253,1,2
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-27,295,1,1
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,HelloTickets,2026-07-28,324,1,0
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,Ticket Squeeze,2026-07-23,195,,5
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,Ticket Squeeze,2026-07-24,195,,4
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,Ticket Squeeze,2026-07-25,247,,3
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,Ticket Squeeze,2026-07-26,208,,2
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,Ticket Squeeze,2026-07-27,234,,1
+sg-18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,TD Garden,Boston,US,Ticket Squeeze,2026-07-28,258,,0
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-21,55,1,7
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-22,73,1,6
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-23,62,1,5
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-24,66,1,4
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-25,66,1,3
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-26,66,1,2
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-27,64,1,1
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,HelloTickets,2026-07-28,49,1,0
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-23,50,,5
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-24,51,,4
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-25,52,,3
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-26,52,,2
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-27,52,,1
+sg-18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,Riverbend Music Center,Cincinnati,US,Ticket Squeeze,2026-07-28,42,,0
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-21,61,1,7
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-22,84,1,6
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-23,83,1,5
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-24,78,1,4
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-25,78,1,3
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-26,83,1,2
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-27,83,1,1
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,HelloTickets,2026-07-28,84,1,0
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,Ticket Squeeze,2026-07-23,66,,5
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,Ticket Squeeze,2026-07-24,61,,4
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,Ticket Squeeze,2026-07-25,61,,3
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,Ticket Squeeze,2026-07-26,66,,2
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,Ticket Squeeze,2026-07-27,65,,1
+sg-18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,BOK Center,Tulsa,US,Ticket Squeeze,2026-07-28,67,,0
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-14,94,1,14
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-15,94,1,13
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-16,94,1,12
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-17,79,1,11
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-18,83,1,10
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-19,87,1,9
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-20,87,1,8
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-21,87,1,7
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-22,115,1,6
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-23,114,1,5
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-24,118,1,4
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-25,117,1,3
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-26,117,1,2
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-27,160,1,1
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,HelloTickets,2026-07-28,157,1,0
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,Ticket Squeeze,2026-07-23,96,,5
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,Ticket Squeeze,2026-07-24,96,,4
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,Ticket Squeeze,2026-07-25,95,,3
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,Ticket Squeeze,2026-07-26,95,,2
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,Ticket Squeeze,2026-07-27,126,,1
+sg-18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,CFG Bank Arena,Baltimore,US,Ticket Squeeze,2026-07-28,136,,0
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-14,125,1,15
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-15,111,1,14
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-16,159,1,13
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-17,159,1,12
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-18,172,1,11
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-19,172,1,10
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-20,172,1,9
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-21,172,1,8
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-22,244,1,7
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-23,270,1,6
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-24,270,1,5
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-25,264,1,4
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-26,245,1,3
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-27,250,1,2
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-28,248,1,1
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,HelloTickets,2026-07-29,287,1,0
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-23,218,,6
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-24,221,,5
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-25,216,,4
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-26,185,,3
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-27,204,,2
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-28,198,,1
+sg-17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,Target Center,Minneapolis,US,Ticket Squeeze,2026-07-29,229,,0
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-22,202,1,7
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-23,202,1,6
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-24,193,1,5
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-25,186,1,4
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-26,165,1,3
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-27,165,1,2
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,HelloTickets,2026-07-28,166,1,1
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-23,161,,6
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-24,153,,5
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-25,147,,4
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-26,136,,3
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-27,129,,2
+sg-17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,Red Rocks Amphitheatre,Morrison,US,Ticket Squeeze,2026-07-28,128,,1
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-21,59,1,8
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-22,80,1,7
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-23,80,1,6
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-24,80,1,5
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-25,90,1,4
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-26,93,1,3
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-27,78,1,2
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-28,78,1,1
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,HelloTickets,2026-07-29,90,1,0
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-23,65,,6
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-24,66,,5
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-25,76,,4
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-26,76,,3
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-27,62,,2
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-28,62,,1
+sg-18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,American Airlines Center,Dallas,US,Ticket Squeeze,2026-07-29,88,,0
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-23,61,1,6
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-24,61,1,5
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-25,104,1,4
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-26,103,1,3
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-27,83,1,2
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-28,83,1,1
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-29,61,1,0
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-23,96,,6
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-24,87,,5
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-25,84,,4
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-26,76,,3
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-27,68,,2
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-28,56,,1
+sg-18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-29,47,,0
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-14,256,1,15
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-15,232,1,14
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-16,232,1,13
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-17,232,1,12
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-18,255,1,11
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-19,263,1,10
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-20,249,1,9
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-21,232,1,8
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-22,306,1,7
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-23,219,1,6
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-24,236,1,5
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-25,267,1,4
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-26,250,1,3
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-27,264,1,2
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-28,248,1,1
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,HelloTickets,2026-07-29,252,1,0
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-23,195,,6
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-24,195,,5
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-25,234,,4
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-26,208,,3
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-27,234,,2
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-28,215,,1
+sg-18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,TD Garden,Boston,US,Ticket Squeeze,2026-07-29,221,,0
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-21,49,1,8
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-22,112,1,7
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-23,118,1,6
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-24,129,1,5
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-25,129,1,4
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-26,159,1,3
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-27,193,1,2
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-28,197,1,1
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,HelloTickets,2026-07-29,217,1,0
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-23,97,,6
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-24,108,,5
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-25,108,,4
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-26,168,,3
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-27,166,,2
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-28,156,,1
+sg-18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-29,209,,0
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-23,98,1,6
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-24,104,1,5
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-25,109,1,4
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-26,109,1,3
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-27,117,1,2
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-28,117,1,1
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,HelloTickets,2026-07-29,78,1,0
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-23,78,,6
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-24,85,,5
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-25,87,,4
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-26,85,,3
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-27,92,,2
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-28,81,,1
+sg-18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,FirstBank Amphitheater,Franklin,US,Ticket Squeeze,2026-07-29,63,,0
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-23,224,1,6
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-24,224,1,5
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-25,224,1,4
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-26,224,1,3
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-27,224,1,2
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-28,224,1,1
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,HelloTickets,2026-07-29,224,1,0
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-23,167,,6
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-24,149,,5
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-25,158,,4
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-26,138,,3
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-27,141,,2
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-28,109,,1
+sg-18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,Riviera Theatre - Chicago,Chicago,US,Ticket Squeeze,2026-07-29,143,,0
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-14,301,1,16
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-15,304,1,15
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-16,304,1,14
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-17,296,1,13
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-18,281,1,12
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-19,240,1,11
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-20,266,1,10
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-21,252,1,9
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-22,349,1,8
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-23,341,1,7
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-24,315,1,6
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-25,317,1,5
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-26,320,1,4
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-27,341,1,3
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-28,329,1,2
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-29,315,1,1
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,HelloTickets,2026-07-30,359,1,0
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-23,270,,7
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-24,258,,6
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-25,276,,5
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-26,283,,4
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-27,271,,3
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-28,280,,2
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-29,260,,1
+sg-17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,Madison Square Garden,New York,US,Ticket Squeeze,2026-07-30,293,,0
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-23,33,1,7
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-24,33,1,6
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-25,33,1,5
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-26,33,1,4
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-27,33,1,3
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-28,33,1,2
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,HelloTickets,2026-07-29,33,1,1
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-23,41,,7
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-24,41,,6
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-25,41,,5
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-26,41,,4
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-27,41,,3
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-28,30,,2
+sg-17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,Blossom Music Center,Cuyahoga Falls,US,Ticket Squeeze,2026-07-29,30,,1
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-14,134,1,16
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-15,134,1,15
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-16,134,1,14
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-17,134,1,13
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-18,134,1,12
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-19,110,1,11
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-20,110,1,10
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-21,110,1,9
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-22,148,1,8
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-23,148,1,7
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-24,148,1,6
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-25,148,1,5
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-26,159,1,4
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-27,159,1,3
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-28,159,1,2
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-29,159,1,1
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,HelloTickets,2026-07-30,204,1,0
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-23,114,,7
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-24,96,,6
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-25,92,,5
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-26,131,,4
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-27,113,,3
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-28,203,,2
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-29,142,,1
+sg-17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,Moody Center ATX,Austin,US,Ticket Squeeze,2026-07-30,168,,0
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-14,427,1,16
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-15,510,1,15
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-16,510,1,14
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-17,449,1,13
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-18,449,1,12
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-19,465,1,11
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-20,398,1,10
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-21,425,1,9
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-22,628,1,8
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-23,588,1,7
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-24,588,1,6
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-25,507,1,5
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-26,563,1,4
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-27,563,1,3
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-28,469,1,2
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,HelloTickets,2026-07-29,382,1,1
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-23,534,,7
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-24,512,,6
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-25,403,,5
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-26,370,,4
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-27,370,,3
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-28,370,,2
+sg-18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-29,304,,1
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-14,51,1,16
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-15,51,1,15
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-16,51,1,14
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-17,51,1,13
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-18,51,1,12
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-19,52,1,11
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-20,58,1,10
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-21,57,1,9
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-22,76,1,8
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-23,78,1,7
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-24,80,1,6
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-25,81,1,5
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-26,86,1,4
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-27,86,1,3
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-28,76,1,2
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,HelloTickets,2026-07-29,76,1,1
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-23,64,,7
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-24,65,,6
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-25,65,,5
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-26,70,,4
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-27,77,,3
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-28,75,,2
+sg-18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,Fenway Park,Boston,US,Ticket Squeeze,2026-07-29,61,,1
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-24,163,1,6
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-25,163,1,5
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-26,163,1,4
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-27,163,1,3
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-28,168,1,2
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-29,163,1,1
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,HelloTickets,2026-07-30,160,1,0
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-24,136,,6
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-25,129,,5
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-26,134,,4
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-27,134,,3
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-28,134,,2
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-29,130,,1
+sg-18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,Ascend Amphitheater,Nashville,US,Ticket Squeeze,2026-07-30,127,,0
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-14,50,1,16
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-15,50,1,15
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-16,50,1,14
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-17,50,1,13
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-18,50,1,12
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-19,56,1,11
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-20,56,1,10
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-21,66,1,9
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-22,87,1,8
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-23,87,1,7
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-24,83,1,6
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-25,70,1,5
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-26,70,1,4
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-27,59,1,3
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-28,52,1,2
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-29,70,1,1
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,HelloTickets,2026-07-30,70,1,0
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-23,67,,7
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-24,65,,6
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-25,55,,5
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-26,55,,4
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-27,46,,3
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-28,56,,2
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-29,56,,1
+sg-18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,United Supermarkets Arena,Lubbock,US,Ticket Squeeze,2026-07-30,56,,0
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-23,78,1,7
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-24,62,1,6
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-25,70,1,5
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-26,70,1,4
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-27,70,1,3
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-28,69,1,2
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,HelloTickets,2026-07-29,69,1,1
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-23,51,,7
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-24,50,,6
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-25,56,,5
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-26,56,,4
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-27,56,,3
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-28,55,,2
+sg-18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,Merriweather Post Pavilion,Columbia,US,Ticket Squeeze,2026-07-29,53,,1
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-14,173,1,16
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-15,173,1,15
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-16,151,1,14
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-17,151,1,13
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-18,158,1,12
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-19,158,1,11
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-20,157,1,10
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-21,157,1,9
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-22,211,1,8
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-23,211,1,7
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-24,211,1,6
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-25,169,1,5
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-26,173,1,4
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-27,173,1,3
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-28,173,1,2
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-29,173,1,1
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-23,151,,7
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-24,157,,6
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-25,149,,5
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-26,143,,4
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-27,150,,3
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-28,142,,2
+sg-18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-29,124,,1
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-23,117,1,7
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-24,107,1,6
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-25,107,1,5
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-26,107,1,4
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-27,107,1,3
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-28,98,1,2
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-29,100,1,1
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,HelloTickets,2026-07-30,97,1,0
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-23,92,,7
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-24,85,,6
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-25,85,,5
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-26,85,,4
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-27,81,,3
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-28,79,,2
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-29,72,,1
+sg-18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,Cascades Amphitheater,Ridgefield,US,Ticket Squeeze,2026-07-30,82,,0
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-23,67,1,7
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-24,67,1,6
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-25,124,1,5
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-26,107,1,4
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-27,100,1,3
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-28,93,1,2
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-29,93,1,1
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,HelloTickets,2026-07-30,93,1,0
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-23,53,,7
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-24,55,,6
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-25,98,,5
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-26,90,,4
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-27,79,,3
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-28,66,,2
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-29,66,,1
+sg-18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,Hollywood Casino Amphitheatre - MO,Maryland Heights,US,Ticket Squeeze,2026-07-30,59,,0
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-16,118,1,14
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-17,125,1,13
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-18,110,1,12
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-19,104,1,11
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-20,102,1,10
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-21,59,1,9
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-22,86,1,8
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-23,80,1,7
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-24,80,1,6
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-25,80,1,5
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-26,80,1,4
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-27,135,1,3
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-28,154,1,2
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-29,176,1,1
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,HelloTickets,2026-07-30,174,1,0
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-23,62,,7
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-24,62,,6
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-25,62,,5
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-26,62,,4
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-27,118,,3
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-28,123,,2
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-29,143,,1
+sg-18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,Ball Arena,Denver,US,Ticket Squeeze,2026-07-30,149,,0
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,HelloTickets,2026-07-25,132,1,5
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,HelloTickets,2026-07-26,142,1,4
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,HelloTickets,2026-07-27,142,1,3
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,HelloTickets,2026-07-28,132,1,2
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,HelloTickets,2026-07-29,132,1,1
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,Ticket Squeeze,2026-07-25,105,,5
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,Ticket Squeeze,2026-07-26,112,,4
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,Ticket Squeeze,2026-07-27,111,,3
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,Ticket Squeeze,2026-07-28,106,,2
+sg-18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,Rio Rancho Events Center,Rio Rancho,US,Ticket Squeeze,2026-07-29,106,,1
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-14,176,1,17
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-15,180,1,16
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-16,175,1,15
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-17,175,1,14
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-18,164,1,13
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-19,160,1,12
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-20,164,1,11
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-21,164,1,10
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-22,221,1,9
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-23,293,1,8
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-24,297,1,7
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-25,303,1,6
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-26,304,1,5
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-27,286,1,4
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-28,295,1,3
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-29,238,1,2
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,HelloTickets,2026-07-30,320,1,1
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-23,236,,8
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-24,236,,7
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-25,243,,6
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-26,251,,5
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-27,230,,4
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-28,234,,3
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-29,193,,2
+sg-17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,Lincoln Financial Field,Philadelphia,US,Ticket Squeeze,2026-07-30,258,,1
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-25,132,1,6
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-26,123,1,5
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-27,190,1,4
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-28,190,1,3
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-29,163,1,2
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-30,211,1,1
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,HelloTickets,2026-07-31,211,1,0
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-25,113,,6
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-26,147,,5
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-27,152,,4
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-28,205,,3
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-29,130,,2
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-30,155,,1
+sg-17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,Northwell Health at Jones Beach Theater,Wantagh,US,Ticket Squeeze,2026-07-31,148,,0
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-14,149,1,17
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-15,157,1,16
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-16,152,1,15
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-17,127,1,14
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-18,141,1,13
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-19,140,1,12
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-20,149,1,11
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-21,141,1,10
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-22,166,1,9
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-23,179,1,8
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-24,168,1,7
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-25,168,1,6
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-26,157,1,5
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-27,152,1,4
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-28,152,1,3
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-29,152,1,2
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,HelloTickets,2026-07-30,134,1,1
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-23,143,,8
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-24,143,,7
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-25,143,,6
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-26,125,,5
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-27,132,,4
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-28,130,,3
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-29,123,,2
+sg-17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,SnapDragon Stadium,San Diego,US,Ticket Squeeze,2026-07-30,123,,1
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-20,75,1,11
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-21,73,1,10
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-22,98,1,9
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-23,98,1,8
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-24,98,1,7
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-25,98,1,6
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-26,97,1,5
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,HelloTickets,2026-07-27,97,1,4
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-23,91,,8
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-24,86,,7
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-25,84,,6
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-26,76,,5
+sg-18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,Weidner Field,Colorado Springs,US,Ticket Squeeze,2026-07-27,76,,4
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-14,159,1,17
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-15,159,1,16
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-16,159,1,15
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-17,159,1,14
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-18,159,1,13
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-19,159,1,12
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-20,159,1,11
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-21,94,1,10
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-22,117,1,9
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-23,131,1,8
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-24,128,1,7
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-25,138,1,6
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-26,143,1,5
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-27,143,1,4
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-28,128,1,3
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-29,138,1,2
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-30,138,1,1
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,HelloTickets,2026-07-31,182,1,0
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-23,103,,8
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-24,107,,7
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-25,116,,6
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-26,118,,5
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-27,118,,4
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-28,118,,3
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-29,119,,2
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-30,109,,1
+sg-18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,Globe Life Field,Arlington,US,Ticket Squeeze,2026-07-31,144,,0
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-18,43,1,13
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-19,43,1,12
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-20,48,1,11
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-21,48,1,10
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-22,64,1,9
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-23,58,1,8
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-24,58,1,7
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-25,58,1,6
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-26,58,1,5
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-27,58,1,4
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-28,69,1,3
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-29,75,1,2
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-30,78,1,1
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-23,48,,8
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-24,45,,7
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-25,45,,6
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-26,45,,5
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-27,50,,4
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-28,57,,3
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-29,60,,2
+sg-18079662,Live at Fenway Park,Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-30,62,,1
+sg-18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,Ford Idaho Center,Nampa,US,HelloTickets,2026-07-24,348,1,7
+sg-18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,Ford Idaho Center,Nampa,US,HelloTickets,2026-07-25,345,1,6
+sg-18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,Ford Idaho Center,Nampa,US,HelloTickets,2026-07-27,321,1,4
+sg-18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,Ford Idaho Center,Nampa,US,Ticket Squeeze,2026-07-24,276,,7
+sg-18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,Ford Idaho Center,Nampa,US,Ticket Squeeze,2026-07-25,273,,6
+sg-18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,Ford Idaho Center,Nampa,US,Ticket Squeeze,2026-07-27,287,,4
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-25,58,1,6
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-26,58,1,5
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-27,58,1,4
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-28,69,1,3
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-29,75,1,2
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,HelloTickets,2026-07-30,78,1,1
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-25,45,,6
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-26,45,,5
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-27,50,,4
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-28,57,,3
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-29,60,,2
+sg-18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,Fenway Park,Boston,US,Ticket Squeeze,2026-07-30,62,,1
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-14,63,1,17
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-15,63,1,16
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-16,63,1,15
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-17,63,1,14
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-18,63,1,13
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-19,63,1,12
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-20,95,1,11
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-21,80,1,10
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-22,107,1,9
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-23,107,1,8
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-24,107,1,7
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-25,107,1,6
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-26,107,1,5
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-27,107,1,4
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-28,124,1,3
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-29,124,1,2
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-30,124,1,1
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,HelloTickets,2026-07-31,80,1,0
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-23,85,,8
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-24,85,,7
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-25,85,,6
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-26,104,,5
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-27,99,,4
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-28,99,,3
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-29,73,,2
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-30,65,,1
+sg-18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,Mortgage Matchup Center,Phoenix,US,Ticket Squeeze,2026-07-31,67,,0
+sg-18140174,Turnpike Troubadours with Muscadine Bloodline and Dexter and The Moonrocks,Turnpike Troubadours,Music,2026-07-31,Everwise Amphitheater at White River State Park,Indianapolis,US,HelloTickets,2026-07-26,143,1,5
+sg-18140174,Turnpike Troubadours with Muscadine Bloodline and Dexter and The Moonrocks,Turnpike Troubadours,Music,2026-07-31,Everwise Amphitheater at White River State Park,Indianapolis,US,HelloTickets,2026-07-29,155,1,2
+sg-18140174,Turnpike Troubadours with Muscadine Bloodline and Dexter and The Moonrocks,Turnpike Troubadours,Music,2026-07-31,Everwise Amphitheater at White River State Park,Indianapolis,US,Ticket Squeeze,2026-07-26,113,,5
+sg-18140174,Turnpike Troubadours with Muscadine Bloodline and Dexter and The Moonrocks,Turnpike Troubadours,Music,2026-07-31,Everwise Amphitheater at White River State Park,Indianapolis,US,Ticket Squeeze,2026-07-29,125,,2
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-14,98,1,17
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-15,98,1,16
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-16,98,1,15
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-17,98,1,14
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-18,98,1,13
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-19,98,1,12
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-20,98,1,11
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-21,94,1,10
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-22,124,1,9
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-23,121,1,8
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-24,118,1,7
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-25,146,1,6
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-26,151,1,5
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-27,142,1,4
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-28,142,1,3
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-29,160,1,2
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-30,151,1,1
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,HelloTickets,2026-07-31,151,1,0
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-23,102,,8
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-24,104,,7
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-25,117,,6
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-26,116,,5
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-27,114,,4
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-28,125,,3
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-29,127,,2
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-30,129,,1
+sg-18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,TD Garden,Boston,US,Ticket Squeeze,2026-07-31,151,,0

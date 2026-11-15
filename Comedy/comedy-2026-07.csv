@@ -1,0 +1,181 @@
+event_id,event,act,category,event_date,venue,city,country,marketplace,day,lowest_price_usd,fees_included,days_before_event
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,HelloTickets,2026-07-21,38,1,4
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,HelloTickets,2026-07-22,52,1,3
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,HelloTickets,2026-07-23,52,1,2
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,HelloTickets,2026-07-24,35,1,1
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,HelloTickets,2026-07-25,44,1,0
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,Ticket Squeeze,2026-07-23,41,,2
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,Ticket Squeeze,2026-07-24,28,,1
+sg-18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,Selena Auditorium At the American Bank Center,Corpus Christi,US,Ticket Squeeze,2026-07-25,34,,0
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,HelloTickets,2026-07-22,231,1,3
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,HelloTickets,2026-07-23,200,1,2
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,HelloTickets,2026-07-24,245,1,1
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,HelloTickets,2026-07-25,245,1,0
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,Ticket Squeeze,2026-07-23,193,,2
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,Ticket Squeeze,2026-07-24,191,,1
+sg-18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,The Venue at Thunder Valley Casino Resort,Lincoln,US,Ticket Squeeze,2026-07-25,176,,0
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-14,53,1,16
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-15,53,1,15
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-16,53,1,14
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-17,53,1,13
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-18,53,1,12
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-19,53,1,11
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-20,53,1,10
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-21,52,1,9
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-22,70,1,8
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-23,70,1,7
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-24,70,1,6
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-25,69,1,5
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-26,70,1,4
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-27,69,1,3
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-28,69,1,2
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-29,67,1,1
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-30,70,1,0
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-23,47,,7
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-24,60,,6
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-25,60,,5
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-26,54,,4
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-27,54,,3
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-28,54,,2
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-29,54,,1
+sg-17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-30,61,,0
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-14,75,1,16
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-15,75,1,15
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-16,75,1,14
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-17,69,1,13
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-18,69,1,12
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-19,51,1,11
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-20,51,1,10
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-21,51,1,9
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-22,95,1,8
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-23,95,1,7
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-24,76,1,6
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-25,76,1,5
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-26,93,1,4
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-27,93,1,3
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-28,104,1,2
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-29,121,1,1
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,HelloTickets,2026-07-30,76,1,0
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-23,76,,7
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-24,61,,6
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-25,100,,5
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-26,74,,4
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-27,88,,3
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-28,87,,2
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-29,100,,1
+sg-18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,Pacific Amphitheatre,Costa Mesa,US,Ticket Squeeze,2026-07-30,74,,0
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-21,37,1,9
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-22,83,1,8
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-23,83,1,7
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-24,83,1,6
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-25,83,1,5
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-26,83,1,4
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-27,83,1,3
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-28,67,1,2
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-29,56,1,1
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,HelloTickets,2026-07-30,67,1,0
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-23,66,,7
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-24,65,,6
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-25,65,,5
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-26,65,,4
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-27,53,,3
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-28,46,,2
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-29,33,,1
+sg-18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,The Midland Theatre - MO,Kansas City,US,Ticket Squeeze,2026-07-30,53,,0
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-21,210,1,9
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-22,171,1,8
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-23,171,1,7
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-24,171,1,6
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-25,171,1,5
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-26,171,1,4
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-27,171,1,3
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-28,171,1,2
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-29,171,1,1
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,HelloTickets,2026-07-30,171,1,0
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-23,182,,7
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-24,162,,6
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-25,162,,5
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-26,139,,4
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-27,139,,3
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-28,168,,2
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-29,168,,1
+sg-18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,The Mountain Winery - Saratoga,Saratoga,US,Ticket Squeeze,2026-07-30,168,,0
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-14,37,1,17
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-15,37,1,16
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-16,37,1,15
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-17,37,1,14
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-18,37,1,13
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-19,40,1,12
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-20,38,1,11
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-21,34,1,10
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-22,45,1,9
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-23,33,1,8
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-24,33,1,7
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-25,24,1,6
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-26,24,1,5
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-27,49,1,4
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-28,61,1,3
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-29,50,1,2
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-30,49,1,1
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,HelloTickets,2026-07-31,49,1,0
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-23,26,,8
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-24,24,,7
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-25,19,,6
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-26,13,,5
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-27,49,,4
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-28,46,,3
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-29,40,,2
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-30,40,,1
+sg-17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,PPG Paints Arena,Pittsburgh,US,Ticket Squeeze,2026-07-31,34,,0
+sg-18020566,Penn & Teller with Mike Jones,Penn & Teller,Comedy,2026-07-31,Penn and Teller Theater at Rio Las Vegas,Las Vegas,US,HelloTickets,2026-07-29,124,1,2
+sg-18020566,Penn & Teller with Mike Jones,Penn & Teller,Comedy,2026-07-31,Penn and Teller Theater at Rio Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-29,99,,2
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-14,35,1,17
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-15,35,1,16
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-16,30,1,15
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-17,28,1,14
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-18,28,1,13
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-19,23,1,12
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-20,26,1,11
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-21,25,1,10
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-22,33,1,9
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-23,31,1,8
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-24,31,1,7
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-25,31,1,6
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-26,38,1,5
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-27,36,1,4
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-28,36,1,3
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-29,36,1,2
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-30,38,1,1
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,HelloTickets,2026-07-31,42,1,0
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-23,25,,8
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-24,23,,7
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-25,28,,6
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-26,29,,5
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-27,29,,4
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-28,27,,3
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-29,32,,2
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-30,30,,1
+sg-18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,Albany Med Health System at SPAC,Saratoga Springs,US,Ticket Squeeze,2026-07-31,25,,0
+sg-18117272,Live at DECC Symphony Hall,Killers of Kill Tony,Comedy,2026-07-31,DECC Symphony Hall,Duluth,US,HelloTickets,2026-07-25,100,1,6
+sg-18117272,Live at DECC Symphony Hall,Killers of Kill Tony,Comedy,2026-07-31,DECC Symphony Hall,Duluth,US,HelloTickets,2026-07-26,100,1,5
+sg-18117272,Live at DECC Symphony Hall,Killers of Kill Tony,Comedy,2026-07-31,DECC Symphony Hall,Duluth,US,Ticket Squeeze,2026-07-25,82,,6
+sg-18117272,Live at DECC Symphony Hall,Killers of Kill Tony,Comedy,2026-07-31,DECC Symphony Hall,Duluth,US,Ticket Squeeze,2026-07-26,82,,5
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-18,135,1,13
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-19,135,1,12
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-20,126,1,11
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-21,126,1,10
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-22,169,1,9
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-23,165,1,8
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-24,165,1,7
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-25,163,1,6
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-26,163,1,5
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-27,163,1,4
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-28,163,1,3
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,HelloTickets,2026-07-29,163,1,2
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-23,132,,8
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-24,132,,7
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-25,132,,6
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-26,132,,5
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-27,132,,4
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-28,132,,3
+sg-18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,Treasure Island Resort and Casino,Welch,US,Ticket Squeeze,2026-07-29,132,,2
