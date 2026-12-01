@@ -145,7 +145,11 @@ def feature_engineering(df):
     df["state"] = df["city"].map(city_to_state)
     df["region"] = df["state"].map(regions_inverted)
 
-    # Encode regions (categorical variables need to be binary 1 or 0 so the model can interpret them)
+    # Encode regions (categorical variables need to be boolean so the model can interpret them)
+    # Note: there are actually four regions (northeast, midwest, south and west)
+
+    # I used dummy encoding (https://towardsdatascience.com/encoding-categorical-variables-one-hot-vs-dummy-encoding-6d5b9c46e2db/)
+    # to make the data simpler
     df = pd.get_dummies(
         df,
         columns=["region"],
