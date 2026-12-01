@@ -114,23 +114,44 @@ def check_lowest_prices(all_prices, best_prices):
 
 
 # -----------------------------------------------------------------------------------------------
-# Check to make sure the venue sizes make sense ⚠️
+# Check to make sure the venue sizes make sense 
 # -----------------------------------------------------------------------------------------------
 # Look at the venue information and the venue_size number and see if it makes sense (large stadiums and arenas vs. small theaters etc.)
 
 # Note there are some NA values where capacity could not be found with the API, but it shouldn't be a significant
 # issue that would affect model training.
-def check_venue_sizes(df):
+def check_venue_sizes(df, event_id=None):
     venue_info = df[["event_id", "promoter", "act", "venue", "venue_size"]]
 
+    if not event_id:
+        print(pd.Series(venue_info["event_id"].unique()))
+    else:
+        return venue_info[venue_info["event_id"] == event_id]
 
     return venue_info
 
 #---------------------------------------------------------------------------
-# Check to make sure new columns were created successfully and make sense ⚠️
+# Check to make sure new columns were created successfully and make sense 
 #----------------------------------------------------------------------------
-def check_feature_engineering(df):
-    pass
+def check_feature_engineering(df, columns=None):
+
+    if not columns:
+        print("All columns:")
+        print(pd.Series(df.columns))
+        print("\n")
+        print(f""" Engineered columns:
+               "event_month"
+               "venue_size"
+               "state",
+               "region_northeast",
+               "region_south",
+               "region_west"
+        """)
+
+        print("Call the function again with column names in a list as a parameter to inspect specific columns.")
+
+    else:
+        return df[columns]
 
 # -----------------------------------------------------------------------------------------------
 # Check data types of all columns
@@ -236,15 +257,25 @@ def outliers(df):
     check_expensive = df["lowest_price_usd"] > (df["lowest_price_usd"].max() - 50)
 
     if check_0.any():
-        return df.index[check_0]
-    elif check_expensive.any():
-        idx = df.index[check_expensive]
-        print("Rows where lowest_price_usd is within $50 of the most expensive ticket in the data set")
-        print("Check for obvious outliers that might affect the model")
-        return df.loc[idx].reset_index()
+        return df.loc[check_0].reset_index()
     else:
-        print("No prices were either less than or equal to $0 or within $200 of the max.")
-        return 
+        print("No rows found with price of $0 or negative price")
+
+
+    if check_expensive.any():
+        print("\n")
+        print(f"Max ticket price: ${df['lowest_price_usd'].max()}")
+        print("\n")
+        print("Rows where lowest_price_usd is within $50 of the most expensive ticket in the data set:")
+        print("(Check for obvious outliers that might affect the model.)")
+        return df.loc[check_expensive].reset_index()
+    else:
+        print("No rows found within $50 of highest ticket price")
+
+    return
+
+
+ 
 
 # -----------------------------------------------------------------------------------------------
 # Check to make sure the days_before_event column aligns with the event_date column correctly
@@ -276,11 +307,11 @@ def check_days_before(df):
 # Make sure to check each of the files, there should be 5 in each folder assigned for a total of 10 CSVs.
 # You can also check any other files if you want to
 
-# Open python in the terminal and copy and paste this to start (without the "#""):
+# Open python in the terminal and copy and paste this to start (without the "#"):
 #-------------------------------------------------------------------------
 ##### from transform import create_dfs
 ##### from cleaning import *
-##### file_path = "Concerts\music-2026-08.csv" #### <--- Insert a file path here
+##### file_path = "Comedy\comedy-2026-07.csv" #### <--- Insert a file path here
 ##### original_df, all_prices, best_prices, final_df = create_dfs(file_path)
 #-------------------------------------------------------------------------
 
@@ -303,8 +334,15 @@ def check_days_before(df):
 #                         -- to see just one event
 
 # check_lowest_prices(all_prices, best_prices)
-# check_venue_sizes(df)
-# check_feature_engineering(df)
+# check_venue_sizes(df, *event_id) -- Returns all event IDs and data frame
+#                                  -- Similarly to other functions can use x = check_venue_sizes(final_df) and print x to get the data frame
+#                                  -- Call the function again with event_id parameter to get individual events
+#
+# check_feature_engineering(df, columns) -- If columns parameter is not passed, prints all columns as well as engineered columns to help create a list
+#                                        -- Create a list of column names
+#                                        -- Call the function again as x = check_feature_engineering(final_df, columns) to get the data frame
+#                                        -- Check that columns and values in the columns make sense
+#
 # check_data_types(df)
 # categories(df, *column_names=None) -- Call the function once with just categories(final_df) or any other df
 #                                    -- Then create a list of columns like [venue, marketplace]
@@ -316,7 +354,7 @@ def check_days_before(df):
 # outliers(df)                       
 # check_days_before(df)              
 
-# You can always just use the final_df or another data frames manually to check as well
+# You can always just use the final_df or another data frame to manually to check as well
 
 
 # Be sure to make changes as you go and note all changes so we can keep documentation to validate
