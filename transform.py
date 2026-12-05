@@ -11,6 +11,7 @@ descriptions = { "event_id": "TixInfo event id",
     "event_month": "Month of the event", # added
     "venue": "Venue name",
     "venue_size": "Venue capacity",
+    "venue_type": "Kind of venue from its name: stadium, arena, theater, club, amphitheater, music venue, casino/hotel or other", # added
     "city": "City of the venue",
     "state": "State of the venue", # added
     "region_northeast": "1 = in the northeast region, 0 = elsewhere", # added
@@ -147,8 +148,13 @@ def get_capacity(venues):
 
     if todo:
         print(f"Looking up {len(todo)} new venues ({len(venues) - len(todo)} already saved)...")
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            found = list(pool.map(lambda v: search_venue(v, api_key), todo))
+        first = search_venue(todo[0], api_key)  # test the key once before searching everything
+        if first is None:
+            print("  Venue search is unavailable (key out of searches?). Skipping lookups; venue_size stays blank.")
+            found = [None] * len(todo)
+        else:
+            with ThreadPoolExecutor(max_workers=8) as pool:
+                found = [first] + list(pool.map(lambda v: search_venue(v, api_key), todo[1:]))
         new_rows = [{"venue": v, "venue_size": r[0], "source_text": r[1]}
                     for v, r in zip(todo, found) if r is not None]
         if new_rows:
@@ -167,12 +173,47 @@ def add_capacity(df):
     df["venue_size"] = pd.to_numeric(df["venue"].map(c), errors="coerce").round().astype("Int64")
     return df
 
+# Venue type from the venue name (stadium / arena / theater / club ...).
+# Stands in for venue size: covers ~93% of events with no API calls. Unclear names -> "other".
+def venue_type(venue, category=""):
+    v = str(venue).lower()
+    sports = str(category).lower() == "sports"
+    has = lambda *w: any(re.search(rf"\b{x}", v) for x in w)
+    if has("fieldhouse", "coliseum", "colosseum", "arena", "sphere", "saddledome") or "forum" in v:
+        return "arena"
+    if has("stadium", "ballpark", "speedway", "raceway", "bowl\\b"):
+        return "stadium"
+    if has("amphithea", "pavilion", "lawn", "amp\\b", "outdoor"):
+        return "amphitheater"
+    if has("comedy", "improv", "laugh", "funny bone", "punch line", "magician", "club", "tavern",
+           "bar\\b", "pub\\b", "cellar", "brewery", "saloon"):
+        return "club"
+    if has("fillmore", "house of blues", "ballroom", "palladium", "live\\b", "armory", "tabernacle",
+           "rooftop", "terminal", "salt shed"):
+        return "music venue"
+    if has("theat", "teatro", "playhouse", "opera", "stage", "auditorium", "hall", "showroom", "showlounge",
+           "cabaret", "performing arts", "spiegeltent", "opry", "concert", "paramount", "palace",
+           "masonic", "globe", "studio"):
+        return "theater"
+    if sports and has("field", "park", "center", "centre", "garden", "place", "dome"):
+        return "stadium" if has("field", "park") else "arena"
+    if has("garden", "center", "centre", "dome"):
+        return "theater" if has("cultural", "civic", "community", "arts", "convention") else "arena"
+    if has("casino", "resort", "hotel", "wynn", "horseshoe"):
+        return "casino/hotel"
+    if has("field", "park"):
+        return "stadium"
+    return "other"
+
 # Create new columns (feature engineering) that will help to train the model better
 def feature_engineering(df):
     # Create event month column
     df["event_date"] = pd.to_datetime(df["event_date"])
     df["date_recorded"] = pd.to_datetime(df["date_recorded"])
     df["event_month"] = df["event_date"].dt.month
+
+    # Create venue type column
+    df["venue_type"] = [venue_type(v, c) for v, c in zip(df["venue"], df["category"])]
 
     # Create state and region columns from city column
     uscities = pd.read_csv("uscities.csv").sort_values("population")  # biggest city wins for duplicate names
@@ -273,6 +314,7 @@ def create_dfs(file):
                                 "event_month",
                                 "venue",
                                 "venue_size",
+                                "venue_type",
                                 "city",
                                 "state",
                                 "region_northeast",

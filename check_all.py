@@ -129,6 +129,11 @@ def check_file(path):
                  f"{df.drop_duplicates('venue')['venue_size'].notna().mean():.0%} of venues, "
                  f"{df['venue_size'].notna().mean():.0%} of rows")
 
+    vt = df.drop_duplicates("event_id")["venue_type"].value_counts(normalize=True)
+    lines.append("venue_type (share of events): " + ", ".join(f"{k} {v:.0%}" for k, v in vt.items()))
+    if vt.get("other", 0) > 0.15:
+        flags.append(f"{vt['other']:.0%} of events have venue_type 'other' (name gives no clue)")
+
     # --- Save cleaned table -----------------------------------------------
     os.makedirs("cleaned", exist_ok=True)
     out = os.path.join("cleaned", os.path.basename(path))

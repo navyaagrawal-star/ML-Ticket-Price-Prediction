@@ -11,6 +11,7 @@
 - country: {'US': np.int64(374)}
 - marketplace: {'Ticket Squeeze': np.int64(190), 'HelloTickets': np.int64(184)}
 - Venues: 12 | venue_size found for 0% of venues, 0% of rows
+- venue_type (share of events): theater 100%
 - Saved cleaned table to cleaned/theater-2026-07.csv
 
 **Flags**
@@ -27,6 +28,7 @@
 - country: {'US': np.int64(2361)}
 - marketplace: {'HelloTickets': np.int64(1409), 'Ticket Squeeze': np.int64(857), 'TicketNetwork': np.int64(95)}
 - Venues: 66 | venue_size found for 38% of venues, 30% of rows
+- venue_type (share of events): theater 95%, casino/hotel 3%, arena 1%, other 1%, amphitheater 1%, music venue 0%
 - Saved cleaned table to cleaned/theater-2026-08.csv
 
 **Flags**
@@ -43,6 +45,7 @@
 - country: {'US': np.int64(12223)}
 - marketplace: {'HelloTickets': np.int64(10136), 'TicketNetwork': np.int64(1625), 'Ticket Squeeze': np.int64(462)}
 - Venues: 79 | venue_size found for 19% of venues, 29% of rows
+- venue_type (share of events): theater 93%, casino/hotel 6%, other 1%, arena 0%, club 0%, music venue 0%
 - Saved cleaned table to cleaned/theater-2026-09.csv
 
 **Flags**
@@ -60,6 +63,7 @@
 - country: {'US': np.int64(25441), 'GB': np.int64(169), 'CA': np.int64(130), 'ES': np.int64(27), 'FR': np.int64(10), 'NL': np.int64(7), 'SG': np.int64(4)}
 - marketplace: {'HelloTickets': np.int64(14900), 'TicketNetwork': np.int64(5808), 'Ticket Squeeze': np.int64(5080)}
 - Venues: 585 | venue_size found for 2% of venues, 10% of rows
+- venue_type (share of events): theater 81%, arena 10%, casino/hotel 3%, other 2%, stadium 2%, club 1%, music venue 0%, amphitheater 0%
 - Saved cleaned table to cleaned/theater-2026-10.csv
 
 **Flags**
@@ -78,6 +82,7 @@
 - country: {'US': np.int64(16685), 'CA': np.int64(565), 'GB': np.int64(247), 'BE': np.int64(35), 'ES': np.int64(14)}
 - marketplace: {'HelloTickets': np.int64(9791), 'Ticket Squeeze': np.int64(4256), 'TicketNetwork': np.int64(3499)}
 - Venues: 365 | venue_size found for 3% of venues, 7% of rows
+- venue_type (share of events): theater 80%, arena 13%, casino/hotel 3%, stadium 2%, other 2%, music venue 0%, amphitheater 0%
 - Saved cleaned table to cleaned/theater-2026-11.csv
 
 **Flags**
@@ -97,6 +102,7 @@
 - country: {'US': np.int64(544)}
 - marketplace: {'Ticket Squeeze': np.int64(314), 'HelloTickets': np.int64(230)}
 - Venues: 21 | venue_size found for 0% of venues, 0% of rows
+- venue_type (share of events): stadium 96%, theater 4%
 - Saved cleaned table to cleaned/sports-2026-07.csv
 
 **Flags**
@@ -113,6 +119,7 @@
 - country: {'US': np.int64(4705)}
 - marketplace: {'Ticket Squeeze': np.int64(3493), 'HelloTickets': np.int64(1177), 'TicketNetwork': np.int64(35)}
 - Venues: 55 | venue_size found for 0% of venues, 0% of rows
+- venue_type (share of events): stadium 95%, theater 4%, arena 1%, other 0%
 - Saved cleaned table to cleaned/sports-2026-08.csv
 
 **Flags**
@@ -129,6 +136,7 @@
 - country: {'US': np.int64(13108)}
 - marketplace: {'Ticket Squeeze': np.int64(6096), 'HelloTickets': np.int64(4759), 'TicketNetwork': np.int64(2253)}
 - Venues: 85 | venue_size found for 0% of venues, 0% of rows
+- venue_type (share of events): stadium 84%, arena 12%, theater 4%, other 0%
 - Saved cleaned table to cleaned/sports-2026-09.csv
 
 **Flags**
@@ -147,6 +155,7 @@
 - country: {'US': np.int64(34209), 'CA': np.int64(1355), 'GB': np.int64(318), 'IT': np.int64(142), 'ES': np.int64(106), 'DE': np.int64(90), 'PT': np.int64(33), 'FR': np.int64(27), 'SG': np.int64(9)}
 - marketplace: {'HelloTickets': np.int64(22349), 'Ticket Squeeze': np.int64(7837), 'TicketNetwork': np.int64(6103)}
 - Venues: 478 | venue_size found for 0% of venues, 0% of rows
+- venue_type (share of events): arena 47%, stadium 45%, other 5%, theater 1%, amphitheater 1%, music venue 0%, casino/hotel 0%
 - Saved cleaned table to cleaned/sports-2026-10.csv
 
 **Flags**
@@ -169,6 +178,7 @@
 - country: {'US': np.int64(25412), 'CA': np.int64(1099), 'GB': np.int64(231), 'ES': np.int64(210), 'IT': np.int64(84), 'IE': np.int64(48), 'DE': np.int64(42), 'BR': np.int64(41), 'PT': np.int64(35), 'NL': np.int64(29), 'AU': np.int64(8), 'CZ': np.int64(7)}
 - marketplace: {'HelloTickets': np.int64(16975), 'Ticket Squeeze': np.int64(5931), 'TicketNetwork': np.int64(4340)}
 - Venues: 443 | venue_size found for 0% of venues, 0% of rows
+- venue_type (share of events): arena 61%, stadium 31%, other 4%, amphitheater 2%, theater 1%, casino/hotel 0%
 - Saved cleaned table to cleaned/sports-2026-11.csv
 
 **Flags**
