@@ -129,10 +129,11 @@ def add_capacity(df):
 def feature_engineering(df):
     # Create event month column
     df["event_date"] = pd.to_datetime(df["event_date"])
+    df["date_recorded"] = pd.to_datetime(df["date_recorded"])
     df["event_month"] = df["event_date"].dt.month
 
     # Create state and region columns from city column
-    uscities = pd.read_csv("uscities.csv")
+    uscities = pd.read_csv("uscities.csv").sort_values("population")  # biggest city wins for duplicate names
     city_to_state = dict(
         zip(uscities["city"], uscities["state_name"])
     )
@@ -142,14 +143,14 @@ def feature_engineering(df):
         for state in states
     }
 
-    df["state"] = df["city"].map(city_to_state)
+    df["state"] = df["city"].map(city_to_state).where(df["country"] == "US")  # only US events get a state
     df["region"] = df["state"].map(regions_inverted)
 
     # Encode regions (categorical variables need to be boolean so the model can interpret them)
     # Note: there are actually four regions (northeast, midwest, south and west)
-
     # I used dummy encoding (https://towardsdatascience.com/encoding-categorical-variables-one-hot-vs-dummy-encoding-6d5b9c46e2db/)
     # to make the data simpler
+    df["region"] = pd.Categorical(df["region"], categories=["midwest", "northeast", "south", "west"])
     df = pd.get_dummies(
         df,
         columns=["region"],
