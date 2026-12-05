@@ -73,56 +73,98 @@ def rename_columns(df):
 
 #Remove "sg-"
 def clean_id(df):
-    df["event_id"] = df["event_id"].str.replace("sg-","")
+    # IDs come with different source prefixes (sg-, tn-, ht-, tm-), not just "sg-". Remove any of them.
+    # (Checked: no two events end up with the same number after removing the prefix.)
+    df["event_id"] = df["event_id"].str.replace(r"^[a-z]+-", "", regex=True)
+    df["country"] = df["country"].replace({"Canada": "CA"})
     return df
 
 # Create venue size column
-def get_capacity(venues):
-    api_key = "8653da244d4fee78c828be27ad5668606923c2937d494c980e0bf467e4ae97fb"
-    snippets = {}
-    sizes = {}
+CAPACITY_RE = re.compile(
+    r'(?i)'
+    r'(?:hold|accommodate|capacity (?:of|will be|is|ranging from))\s+'
+    r'(?:(?:over|nearly|about|approximately|up to)\s+)?'
+    r'(\d{1,3}(?:,\d{3})+|\d{3,6})'
+    r'(?:\s*(?:to|-|–)\s*(\d{1,3}(?:,\d{3})+|\d{3,6}))?'            # groups 1-2 (2 = upper bound)
+    r'|\b(?:seating for|seats|capacity[^\d.]{0,20}?)\s*'
+    r'(?:(?:over|nearly|about|approximately|up to)\s+)?'
+    r'(\d{1,3}(?:,\d{3})+|\d{3,6})'                                 # group 3
+    r'|(\d{1,3}(?:,\d{3})+|\d{3,6})[ -]person capacity'             # group 4
+    r'|(\d{1,3}(?:,\d{3})+|\d{3,6})(?:\s+\w+){0,2}?\s+seats?\b'     # group 5
+    )
 
-    for venue in venues:
-        params = {
-            "q": f"{venue} capacity, number of seats",
-            "engine": "google",
-            "api_key": api_key,
-            }
+VENUE_CACHE = "venue_sizes.csv"
+
+
+def parse_capacity(text):
+    m = CAPACITY_RE.search(text or "")
+    if not m:
+        return None
+    return int(next(g for g in m.groups() if g).replace(",", ""))
+
+
+def search_venue(venue, api_key):
+    """One Google search per venue. Returns (size, source_text), or None if the search itself failed
+    (bad key, out of searches, network), so that venue is retried next time instead of saved as blank."""
+    params = {"q": f"{venue} capacity, number of seats", "engine": "google", "api_key": api_key}
+    try:
         results = GoogleSearch(params).get_dict()
+    except Exception as e:
+        print(f"  search failed for {venue}: {e}")
+        return None
+    if "error" in results:
+        print(f"  search failed for {venue}: {results['error']}")
+        return None
 
-        if "organic_results" in results.keys():
-            info = results["organic_results"][0]
-            snippets[venue] = info["snippet"]
-        else:
-            print("Search a different key")
+    # Check every place Google might show the capacity, not just the first result
+    texts = []
+    kg = results.get("knowledge_graph", {})
+    texts += [str(v) for k, v in kg.items() if "capacity" in k.lower()]
+    ab = results.get("answer_box", {})
+    texts += [str(ab.get(k, "")) for k in ("answer", "snippet")]
+    texts += [r.get("snippet", "") for r in results.get("organic_results", [])[:3]]
 
-    CAPACITY_RE = re.compile(
-        r'(?i)'
-        r'(?:hold|accommodate|capacity (?:of|will be|is|ranging from))\s+'
-        r'(?:(?:over|nearly|about|approximately|up to)\s+)?'
-        r'(\d{1,3}(?:,\d{3})+|\d{3,6})'
-        r'(?:\s*(?:to|-|–)\s*(\d{1,3}(?:,\d{3})+|\d{3,6}))?'            # groups 1-2 (2 = upper bound)
-        r'|\b(?:seating for|seats|capacity[^\d.]{0,20}?)\s*'
-        r'(?:(?:over|nearly|about|approximately|up to)\s+)?'
-        r'(\d{1,3}(?:,\d{3})+|\d{3,6})'                                 # group 3
-        r'|(\d{1,3}(?:,\d{3})+|\d{3,6})[ -]person capacity'             # group 4
-        r'|(\d{1,3}(?:,\d{3})+|\d{3,6})(?:\s+\w+){0,2}?\s+seats?\b'     # group 5
-        )
+    for t in texts:
+        size = parse_capacity(t)
+        if size:
+            return size, t
+    return None, (texts[0] if texts else "")  # searched fine, but no number found: saved as blank
 
-    for venue, value in snippets.items():
-        m = CAPACITY_RE.search(value)
-        if not m:
-            sizes[venue] = None
-        else:
-            sizes[venue] = int(next(g for g in m.groups() if g).replace(',', ''))
 
-    return sizes
+def get_capacity(venues):
+    """Look up venue capacities, using venue_sizes.csv so each venue is only ever searched once."""
+    from concurrent.futures import ThreadPoolExecutor
+    import os
+
+    api_key = os.environ.get("SERPAPI_KEY", "8653da244d4fee78c828be27ad5668606923c2937d494c980e0bf467e4ae97fb")
+
+    if os.path.exists(VENUE_CACHE):
+        cache = pd.read_csv(VENUE_CACHE)
+    else:
+        cache = pd.DataFrame(columns=["venue", "venue_size", "source_text"])
+    known = set(cache["venue"])
+    todo = [v for v in venues if v not in known]
+
+    if todo:
+        print(f"Looking up {len(todo)} new venues ({len(venues) - len(todo)} already saved)...")
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            found = list(pool.map(lambda v: search_venue(v, api_key), todo))
+        new_rows = [{"venue": v, "venue_size": r[0], "source_text": r[1]}
+                    for v, r in zip(todo, found) if r is not None]
+        if new_rows:
+            cache = pd.concat([cache, pd.DataFrame(new_rows)], ignore_index=True)
+            cache.to_csv(VENUE_CACHE, index=False)
+        failed = sum(r is None for r in found)
+        if failed:
+            print(f"  {failed} searches failed; those venues will be retried next run")
+
+    sizes = dict(zip(cache["venue"], cache["venue_size"]))
+    return {v: sizes.get(v) for v in venues}
 
 def add_capacity(df):
     venues = list(df["venue"].unique())
     c = get_capacity(venues)
-    df["venue_size"] = df["venue"].map(c)
-    df["venue_size"] = df["venue_size"].astype("Int64")
+    df["venue_size"] = pd.to_numeric(df["venue"].map(c), errors="coerce").round().astype("Int64")
     return df
 
 # Create new columns (feature engineering) that will help to train the model better
@@ -143,7 +185,13 @@ def feature_engineering(df):
         for state in states
     }
 
-    df["state"] = df["city"].map(city_to_state).where(df["country"] == "US")  # only US events get a state
+    # City names spelled differently from uscities.csv, plus small towns that are not in it
+    city_fixes = {"Saint Paul": "St. Paul", "Washington DC": "Washington", "Winston Salem": "Winston-Salem"}
+    small_towns = {"Foxborough": "Massachusetts", "Norwell": "Massachusetts", "Uncasville": "Connecticut",
+                   "East Hartford": "Connecticut", "Piscataway": "New Jersey", "Babylon": "New York",
+                   "Purchase": "New York", "Derry Township": "Pennsylvania"}
+    city_to_state.update(small_towns)
+    df["state"] = df["city"].replace(city_fixes).map(city_to_state).where(df["country"] == "US")  # only US events get a state
     df["region"] = df["state"].map(regions_inverted)
 
     # Encode regions (categorical variables need to be boolean so the model can interpret them)
