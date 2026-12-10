@@ -1,0 +1,666 @@
+event_id,event,act,category,event_date,venue,city,country,marketplace,day,lowest_price_usd,days_before_event,venue_size
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-19,161,6,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-20,161,5,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-21,161,4,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-22,217,3,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-23,123,2,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,123,1,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,225,0,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-23,161,2,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,178,1,199
+sg-17925595,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,174,0,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-19,161,6,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-20,161,5,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-21,161,4,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-22,217,3,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-23,123,2,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,123,1,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,225,0,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-23,176,2,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,121,1,199
+sg-17925599,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,174,0,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-19,128,6,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-20,152,5,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-21,152,4,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-22,205,3,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-23,205,2,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,205,1,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,205,0,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-23,176,2,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,121,1,199
+sg-17925600,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,174,0,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-19,128,6,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-20,152,5,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-21,152,4,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-22,205,3,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-23,205,2,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,205,1,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,205,0,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-23,176,2,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,121,1,199
+sg-17925602,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-25,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,174,0,199
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-18,101,7,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-19,101,6,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-20,101,5,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-21,101,4,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-22,132,3,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-23,132,2,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,132,1,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,132,0,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-23,114,2,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,109,1,1232
+sg-17989861,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,205,0,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-18,98,7,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-19,98,6,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-20,98,5,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-21,98,4,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-22,128,3,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-23,128,2,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,128,1,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,128,0,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-23,163,2,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,163,1,1232
+sg-17989871,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-25,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,205,0,1232
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-18,67,7,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-19,74,6,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-20,74,5,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-21,74,4,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-22,103,3,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-23,98,2,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-24,99,1,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-25,99,0,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,106,2,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,106,1,805
+sg-18052826,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,105,0,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-18,67,7,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-19,79,6,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-20,76,5,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-21,73,4,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-22,95,3,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-23,98,2,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-24,99,1,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,HelloTickets,2026-07-25,103,0,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,105,2,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,105,1,805
+sg-18052885,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-25,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,105,0,805
+sg-18119456,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-23,110,2,1702
+sg-18119456,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-24,77,1,1702
+sg-18119456,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,60,0,1702
+sg-18119456,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-23,104,2,1702
+sg-18119456,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-24,79,1,1702
+sg-18119456,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,124,0,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-18,91,7,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-19,91,6,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-20,91,5,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-21,91,4,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-22,119,3,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-23,110,2,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-24,95,1,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,115,0,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-23,100,2,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-24,94,1,1702
+sg-18119457,Aladdin - New York,Aladdin,Theater,2026-07-25,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,124,0,1702
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,151,3,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,149,2,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,149,1,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,149,0,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,115,3,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,115,2,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,115,1,830
+sg-17746058,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-26,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,145,0,830
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-19,74,7,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-20,74,6,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-21,74,5,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-22,97,4,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-23,97,3,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-24,97,2,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-25,97,1,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-23,131,3,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-24,140,2,45
+sg-17923799,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-25,144,1,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-19,74,7,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-20,74,6,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-21,74,5,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-22,97,4,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-23,97,3,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-24,97,2,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,HelloTickets,2026-07-25,97,1,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-23,131,3,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-24,140,2,45
+sg-17923800,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-26,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-25,144,1,45
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,HelloTickets,2026-07-20,143,6,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,HelloTickets,2026-07-21,143,5,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,HelloTickets,2026-07-22,193,4,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,HelloTickets,2026-07-23,193,3,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,154,2,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,154,1,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-23,132,3,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,127,2,199
+sg-17925605,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-26,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,121,1,199
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-20,72,6,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-21,72,5,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-22,94,4,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-23,94,3,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-24,94,2,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-25,94,1,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-26,103,0,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,98,3,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,98,2,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,98,1,805
+sg-18052865,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-26,104,0,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-20,71,6,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-21,69,5,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-22,90,4,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-23,90,3,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-24,88,2,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-25,88,1,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,HelloTickets,2026-07-26,85,0,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,88,3,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,85,2,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,83,1,805
+sg-18052889,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-26,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-26,104,0,805
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-20,91,6,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-21,87,5,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-22,110,4,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-23,119,3,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-24,107,2,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,119,1,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-23,113,3,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-24,112,2,1702
+sg-18119464,Aladdin - New York,Aladdin,Theater,2026-07-26,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,125,1,1702
+sg-17746060,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,126,4,830
+sg-17746060,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,149,3,830
+sg-17746060,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,149,2,830
+sg-17746060,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,115,4,830
+sg-17746060,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,115,3,830
+sg-17746060,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,115,2,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-21,112,6,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-22,151,5,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,151,4,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,149,3,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,149,2,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,149,1,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,115,4,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,115,3,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,115,2,830
+sg-17746061,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-27,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,115,1,830
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-21,126,6,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-22,194,5,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-23,194,4,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-24,194,3,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-25,194,2,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-26,194,1,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-27,194,0,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-23,155,4,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-24,155,3,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-25,155,2,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-26,155,1,700
+sg-17752504,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-27,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-27,155,0,700
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-22,135,6,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,135,5,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,135,4,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,149,3,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,149,2,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,120,5,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,119,4,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,119,3,830
+sg-17746063,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-28,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,119,2,830
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,HelloTickets,2026-07-21,111,7,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,HelloTickets,2026-07-22,145,6,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,HelloTickets,2026-07-23,145,5,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,HelloTickets,2026-07-24,156,4,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,HelloTickets,2026-07-25,156,3,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-23,158,5,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-24,158,4,45
+sg-17923806,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-28,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-25,131,3,45
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-21,87,7,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-22,114,6,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-23,114,5,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,114,4,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,114,3,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-26,114,2,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-27,114,1,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-28,114,0,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-23,216,5,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,221,4,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,221,3,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-26,221,2,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-27,221,1,1232
+sg-17989971,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-28,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-28,214,0,1232
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-22,95,6,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-23,95,5,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-24,95,4,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-25,95,3,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-26,95,2,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-27,98,1,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,HelloTickets,2026-07-28,99,0,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,98,5,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,103,4,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,95,3,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-26,95,2,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-27,106,1,805
+sg-18052841,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-28,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-28,132,0,805
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-21,91,7,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-22,119,6,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-23,119,5,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-24,119,4,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,119,3,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-26,119,2,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-27,119,1,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-28,119,0,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-23,119,5,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-24,118,4,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,126,3,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-26,118,2,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-27,118,1,1702
+sg-18119463,Aladdin - New York,Aladdin,Theater,2026-07-28,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-28,130,0,1702
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-22,126,7,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,126,6,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,126,5,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,126,4,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,149,3,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-27,149,2,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,120,6,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,120,5,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,120,4,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,119,3,830
+sg-17746064,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-27,119,2,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,126,6,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,151,5,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,149,4,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,149,3,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,120,6,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,119,5,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,119,4,830
+sg-17746065,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-29,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,119,3,830
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-22,134,7,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-23,134,6,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-24,134,5,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-25,134,4,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-26,134,3,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-27,134,2,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-28,134,1,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-29,134,0,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-23,105,6,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-24,105,5,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-25,105,4,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-26,105,3,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-27,105,2,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-28,105,1,1800
+sg-17773749,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-29,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-29,105,0,1800
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-23,186,6,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,183,5,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,177,4,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-26,183,3,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-27,183,2,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-28,179,1,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,HelloTickets,2026-07-29,179,0,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-23,155,6,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,153,5,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,153,4,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-26,158,3,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-27,159,2,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-28,159,1,199
+sg-17925606,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-29,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-29,109,0,199
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-22,155,7,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-23,155,6,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-24,155,5,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-25,155,4,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-26,156,3,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-23,151,6,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-24,151,5,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-25,151,4,1622
+sg-17958195,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-29,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-26,146,3,1622
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-22,112,7,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-23,112,6,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,112,5,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,112,4,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-26,112,3,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-27,112,2,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-28,112,1,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-29,112,0,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-23,94,6,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,94,5,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,94,4,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-26,94,3,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-27,108,2,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-28,102,1,1232
+sg-17989884,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-29,141,0,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-22,120,7,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-23,120,6,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,120,5,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,120,4,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-26,120,3,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-27,120,2,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-28,120,1,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-29,120,0,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-23,126,6,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,112,5,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,111,4,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-26,109,3,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-27,126,2,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-28,123,1,1232
+sg-18012579,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-29,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-29,141,0,1232
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,HelloTickets,2026-07-23,94,6,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,HelloTickets,2026-07-24,94,5,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,HelloTickets,2026-07-25,94,4,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,HelloTickets,2026-07-26,94,3,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,HelloTickets,2026-07-27,98,2,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,HelloTickets,2026-07-28,98,1,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,102,6,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,102,5,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,98,4,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-26,97,3,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-27,103,2,805
+sg-18052848,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-29,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-28,106,1,805
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-24,103,5,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-25,103,4,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-26,98,3,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-27,98,2,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-28,98,1,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-24,98,5,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-25,100,4,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-26,97,3,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-27,98,2,499
+sg-18069757,Heathers - New York,Heathers,Theater,2026-07-29,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-28,148,1,499
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-23,119,6,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-24,119,5,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,119,4,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-26,119,3,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-27,119,2,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-28,119,1,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-29,132,0,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-23,116,6,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-24,115,5,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,115,4,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-26,115,3,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-27,115,2,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-28,115,1,1702
+sg-18119466,Aladdin - New York,Aladdin,Theater,2026-07-29,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-29,130,0,1702
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-23,151,7,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,126,6,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,126,5,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,126,4,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-23,115,7,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,115,6,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,115,5,830
+sg-17746066,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-30,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,115,4,830
+sg-17752505,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-30,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-25,199,5,700
+sg-17752505,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-30,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-26,199,4,700
+sg-17752505,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-30,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-25,181,5,700
+sg-17752505,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-30,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-26,181,4,700
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-25,134,5,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-26,134,4,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-27,134,3,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-28,134,2,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-29,134,1,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,HelloTickets,2026-07-30,134,0,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-25,120,5,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-26,115,4,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-27,108,3,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-28,105,2,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-29,105,1,1800
+sg-17773750,Shin Lim - Las Vegas,Shin Lim,Theater,2026-07-30,Palazzo Theatre at The Venetian Resort,Las Vegas,US,Ticket Squeeze,2026-07-30,105,0,1800
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,HelloTickets,2026-07-24,145,6,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,HelloTickets,2026-07-25,145,5,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,HelloTickets,2026-07-26,145,4,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,HelloTickets,2026-07-27,145,3,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,HelloTickets,2026-07-28,145,2,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-24,207,6,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-25,210,5,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-26,196,4,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-27,191,3,45
+sg-17923810,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-30,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-28,217,2,45
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-24,143,6,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,143,5,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-26,191,4,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-27,200,3,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-28,200,2,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-29,111,1,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,HelloTickets,2026-07-30,101,0,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-24,127,6,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,127,5,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-26,127,4,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-27,127,3,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-28,127,2,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-29,130,1,199
+sg-17925607,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-30,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-30,153,0,199
+sg-17958196,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-30,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-23,155,7,1622
+sg-17958196,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-30,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-24,155,6,1622
+sg-17958196,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-30,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-25,160,5,1622
+sg-17958196,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-30,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-23,151,7,1622
+sg-17958196,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-30,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-24,151,6,1622
+sg-17958196,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-30,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-25,153,5,1622
+sg-17958920,Absinthe - Las Vegas,Absinthe,Theater,2026-07-30,Spiegeltent at Caesars Palace,Las Vegas,US,HelloTickets,2026-07-25,283,5,650
+sg-17958920,Absinthe - Las Vegas,Absinthe,Theater,2026-07-30,Spiegeltent at Caesars Palace,Las Vegas,US,HelloTickets,2026-07-26,283,4,650
+sg-17958920,Absinthe - Las Vegas,Absinthe,Theater,2026-07-30,Spiegeltent at Caesars Palace,Las Vegas,US,Ticket Squeeze,2026-07-25,248,5,650
+sg-17958920,Absinthe - Las Vegas,Absinthe,Theater,2026-07-30,Spiegeltent at Caesars Palace,Las Vegas,US,Ticket Squeeze,2026-07-26,248,4,650
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-20,92,10,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-21,92,9,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-22,120,8,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-23,120,7,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,120,6,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,120,5,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-26,120,4,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-27,120,3,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-28,120,2,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-29,120,1,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-30,120,0,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-23,111,7,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,111,6,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,111,5,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-26,109,4,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-27,109,3,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-28,114,2,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-29,114,1,1232
+sg-17989894,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-30,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-30,121,0,1232
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-23,112,7,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-24,112,6,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-25,112,5,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-26,112,4,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-23,143,7,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-24,143,6,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-25,143,5,350
+sg-18015937,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-30,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-26,142,4,350
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-23,95,7,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-24,95,6,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-25,95,5,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-26,95,4,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-27,95,3,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-28,97,2,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,HelloTickets,2026-07-29,97,1,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-23,98,7,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,98,6,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,95,5,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-26,95,4,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-27,95,3,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-28,95,2,805
+sg-18052825,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-30,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-29,103,1,805
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-23,107,7,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-24,104,6,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-25,104,5,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-26,104,4,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-27,104,3,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-28,106,2,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-29,106,1,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-23,102,7,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-24,99,6,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-25,99,5,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-26,99,4,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-27,97,3,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-28,100,2,499
+sg-18069752,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-29,100,1,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-23,142,7,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-24,142,6,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-25,140,5,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-26,141,4,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-27,141,3,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-28,141,2,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-23,143,7,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-24,143,6,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-25,142,5,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-26,140,4,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-27,97,3,499
+sg-18069785,Heathers - New York,Heathers,Theater,2026-07-30,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-28,148,2,499
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-23,125,7,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-24,124,6,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,121,5,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-26,124,4,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-27,124,3,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-28,123,2,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-29,124,1,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-30,132,0,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-23,119,7,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-24,118,6,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,118,5,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-26,118,4,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-27,118,3,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-28,118,2,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-29,118,1,1702
+sg-18119470,Aladdin - New York,Aladdin,Theater,2026-07-30,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-30,130,0,1702
+sg-17746068,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-31,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-24,126,7,830
+sg-17746068,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-31,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-25,126,6,830
+sg-17746068,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-31,Blue Man Theatre at Luxor,Las Vegas,US,HelloTickets,2026-07-26,126,5,830
+sg-17746068,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-31,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-24,115,7,830
+sg-17746068,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-31,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-25,115,6,830
+sg-17746068,Blue Man Group - Las Vegas,Blue Man Group,Theater,2026-07-31,Blue Man Theatre at Luxor,Las Vegas,US,Ticket Squeeze,2026-07-26,115,5,830
+sg-17752507,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-31,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,HelloTickets,2026-07-25,143,6,700
+sg-17752507,RuPaul's Drag Race - Las Vegas,RuPaul's Drag Race,Theater,2026-07-31,Flamingo Showroom at Flamingo Las Vegas,Las Vegas,US,Ticket Squeeze,2026-07-25,115,6,700
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-24,112,7,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-25,112,6,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-26,112,5,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-27,112,4,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-28,112,3,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-29,97,2,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-31,97,0,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-24,158,7,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-25,158,6,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-26,158,5,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-27,158,4,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-28,158,3,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-29,144,2,45
+sg-17923809,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-31,144,0,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-25,112,6,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-26,112,5,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-27,112,4,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-28,112,3,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-29,97,2,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,HelloTickets,2026-07-31,97,0,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-25,158,6,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-26,158,5,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-27,158,4,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-28,158,3,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-29,144,2,45
+sg-17923814,Drunk Romeo & Juliet - New York,Drunk Romeo & Juliet,Theater,2026-07-31,The Ruby Theatre,New York,US,Ticket Squeeze,2026-07-31,144,0,45
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,208,6,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-26,208,5,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-27,208,4,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-28,204,3,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-29,207,2,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-30,207,1,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-31,207,0,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,127,6,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-26,127,5,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-27,127,4,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-28,127,3,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-29,130,2,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-30,130,1,199
+sg-17925610,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-31,136,0,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-25,208,6,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-26,208,5,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-27,208,4,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-28,204,3,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-29,207,2,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-30,207,1,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,HelloTickets,2026-07-31,207,0,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-25,127,6,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-26,127,5,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-27,127,4,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-28,127,3,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-29,130,2,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-30,130,1,199
+sg-17925612,Drunk Romeo & Juliet - Chicago,Drunk Romeo & Juliet,Theater,2026-07-31,The Lion Theatre,Chicago,US,Ticket Squeeze,2026-07-31,136,0,199
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-21,147,10,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-22,192,9,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-23,192,8,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-24,192,7,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-25,192,6,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-26,192,5,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-27,192,4,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-28,192,3,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,HelloTickets,2026-07-29,192,2,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-23,190,8,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-24,190,7,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-25,190,6,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-26,190,5,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-27,190,4,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-28,190,3,1622
+sg-17958198,Harry Potter and The Cursed Child - New York,Harry Potter and the Cursed Child,Theater,2026-07-31,Lyric Theatre - New York,New York,US,Ticket Squeeze,2026-07-29,177,2,1622
+sg-17958923,Absinthe - Las Vegas,Absinthe,Theater,2026-07-31,Spiegeltent at Caesars Palace,Las Vegas,US,HelloTickets,2026-07-25,349,6,650
+sg-17958923,Absinthe - Las Vegas,Absinthe,Theater,2026-07-31,Spiegeltent at Caesars Palace,Las Vegas,US,Ticket Squeeze,2026-07-25,344,6,650
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-24,134,7,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-25,134,6,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-26,134,5,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-27,134,4,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-28,134,3,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-29,134,2,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-30,134,1,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,HelloTickets,2026-07-31,134,0,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-24,114,7,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-25,109,6,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-26,109,5,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-27,109,4,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-28,109,3,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-29,109,2,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-30,131,1,1232
+sg-17989944,Schmigadoon! - New York,Schmigadoon!,Theater,2026-07-31,Nederlander Theatre - NY,New York,US,Ticket Squeeze,2026-07-31,109,0,1232
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-23,112,8,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-24,112,7,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-25,112,6,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,HelloTickets,2026-07-26,112,5,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-23,143,8,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-24,143,7,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-25,143,6,350
+sg-18015947,The Play That Goes Wrong - New York,The Play That Goes Wrong,Theater,2026-07-31,New World Stages - Stage 4,New York,US,Ticket Squeeze,2026-07-26,142,5,350
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-24,90,7,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-25,90,6,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-26,88,5,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-27,88,4,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-28,85,3,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-29,85,2,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-30,89,1,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,HelloTickets,2026-07-31,89,0,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-24,88,7,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-25,86,6,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-26,85,5,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-27,84,4,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-28,87,3,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-29,87,2,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-30,86,1,805
+sg-18052834,Operation Mincemeat - New York,Operation Mincemeat,Theater,2026-07-31,John Golden Theatre,New York,US,Ticket Squeeze,2026-07-31,84,0,805
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-23,141,8,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-24,141,7,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-26,141,5,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-27,140,4,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-28,140,3,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,HelloTickets,2026-07-29,140,2,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-23,132,8,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-24,132,7,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-26,132,5,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-27,132,4,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-28,132,3,499
+sg-18069751,Heathers - New York,Heathers,Theater,2026-07-31,New World Stages - Stage 1,New York,US,Ticket Squeeze,2026-07-29,142,2,499
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-25,110,6,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-26,110,5,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-27,107,4,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-28,107,3,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-29,107,2,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-30,107,1,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,HelloTickets,2026-07-31,132,0,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-25,105,6,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-26,105,5,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-27,104,4,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-28,104,3,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-29,104,2,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-30,104,1,1702
+sg-18119471,Aladdin - New York,Aladdin,Theater,2026-07-31,New Amsterdam Theatre,New York,US,Ticket Squeeze,2026-07-31,118,0,1702
