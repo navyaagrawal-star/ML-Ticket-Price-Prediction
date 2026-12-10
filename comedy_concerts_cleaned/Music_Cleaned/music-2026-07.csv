@@ -1,0 +1,734 @@
+event_id,promoter,act,category,event_date,event_month,venue,venue_size,venue_type,city,state,region_northeast,region_south,region_west,country,marketplace,date_recorded,lowest_price_usd,days_before_event
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-14,495,11
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-15,481,10
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-16,510,9
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-17,479,8
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-18,479,7
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-19,479,6
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-20,480,5
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-21,510,4
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-22,817,3
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-23,648,2
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-24,538,1
+17724148,Live at TD Garden,Ariana Grande,Music,2026-07-25,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,486,0
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-14,49,11
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-15,49,10
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-16,49,9
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-17,49,8
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-18,49,7
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-19,49,6
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-20,49,5
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-21,44,4
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-22,112,3
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-23,93,2
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-24,52,1
+17902656,Cincinnati Music Festival (Saturday Pass),Cincinnati Music Festival,Music,2026-07-25,7,Paycor Stadium,,stadium,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-25,61,0
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-14,113,11
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-15,118,10
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-16,118,9
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-17,118,8
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-18,118,7
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-19,112,6
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-20,112,5
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-21,103,4
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-22,132,3
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-23,106,2
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-24,104,1
+17906858,Live at Ball Arena,Olivia Dean,Music,2026-07-25,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-25,111,0
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-14,104,11
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-15,97,10
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-16,89,9
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-17,101,8
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-18,75,7
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-19,95,6
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-20,94,5
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-21,98,4
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,HelloTickets,2026-07-22,120,3
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,Ticket Squeeze,2026-07-23,98,2
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,Ticket Squeeze,2026-07-24,107,1
+17944594,Zach Bryan with Alabama Shakes,Zach Bryan,Music,2026-07-25,7,Autzen Stadium,,stadium,Eugene,Oregon,False,False,True,US,Ticket Squeeze,2026-07-25,112,0
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-14,111,11
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-15,111,10
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-16,111,9
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-17,111,8
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-18,111,7
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-19,111,6
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-20,111,5
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-21,111,4
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,HelloTickets,2026-07-22,159,3
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,Ticket Squeeze,2026-07-23,128,2
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,Ticket Squeeze,2026-07-24,131,1
+18009459,Cody Johnson with Randy Houser,Cody Johnson,Music,2026-07-25,7,VyStar Veterans Memorial Arena,,arena,Jacksonville,Florida,False,True,False,US,Ticket Squeeze,2026-07-25,130,0
+18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,7,Kia Center,,arena,Orlando,Florida,False,True,False,US,HelloTickets,2026-07-23,42,2
+18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,7,Kia Center,,arena,Orlando,Florida,False,True,False,US,Ticket Squeeze,2026-07-24,63,1
+18032303,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-25,7,Kia Center,,arena,Orlando,Florida,False,True,False,US,Ticket Squeeze,2026-07-25,63,0
+18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,HelloTickets,2026-07-20,89,5
+18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,HelloTickets,2026-07-21,89,4
+18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,HelloTickets,2026-07-22,121,3
+18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-23,86,2
+18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-24,92,1
+18034312,Live at The Meadows Music Theatre,Dave Matthews Band,Music,2026-07-25,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-25,99,0
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-15,45,10
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-16,45,9
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-17,45,8
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-18,72,7
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-19,72,6
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-20,73,5
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-21,73,4
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,HelloTickets,2026-07-22,104,3
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,Ticket Squeeze,2026-07-23,103,2
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,Ticket Squeeze,2026-07-24,105,1
+18034399,Ne-Yo and Akon,Ne-Yo,Music,2026-07-25,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,Ticket Squeeze,2026-07-25,131,0
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-14,332,11
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-15,332,10
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-16,332,9
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-17,332,8
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-18,327,7
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-19,327,6
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-20,335,5
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-21,314,4
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,HelloTickets,2026-07-22,411,3
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-23,314,2
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-24,314,1
+18046796,Ella Langley with Kaitlin Butts and Laci Kaye Booth,Ella Langley,Music,2026-07-25,7,North Charleston Coliseum,,arena,North Charleston,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-25,267,0
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-17,91,8
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-18,90,7
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-19,99,6
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-20,122,5
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-21,126,4
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-22,134,3
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-23,132,2
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-24,134,1
+18079631,Live at Madison Square Garden,Phish,Music,2026-07-25,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-25,184,0
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-14,114,11
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-15,115,10
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-16,102,9
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-17,109,8
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-18,112,7
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-19,83,6
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-20,110,5
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-21,98,4
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,HelloTickets,2026-07-22,114,3
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-23,105,2
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-24,89,1
+18138494,The R&B Tour - Starring Usher Raymond & Chris Brown,USHER & Chris Brown,Music,2026-07-25,7,Nissan Stadium - 1 Titans Way,,stadium,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-25,117,0
+18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-20,59,5
+18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-21,59,4
+18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-22,70,3
+18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-23,70,2
+18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-24,67,1
+18150331,Muse with Bloc Party and The Temper Trap,Muse,Music,2026-07-25,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-25,58,0
+18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,7,The Zoo Amphitheatre,,amphitheater,Oklahoma City,Oklahoma,False,True,False,US,HelloTickets,2026-07-20,41,5
+18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,7,The Zoo Amphitheatre,,amphitheater,Oklahoma City,Oklahoma,False,True,False,US,HelloTickets,2026-07-21,37,4
+18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,7,The Zoo Amphitheatre,,amphitheater,Oklahoma City,Oklahoma,False,True,False,US,HelloTickets,2026-07-22,50,3
+18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,7,The Zoo Amphitheatre,,amphitheater,Oklahoma City,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-23,34,2
+18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,7,The Zoo Amphitheatre,,amphitheater,Oklahoma City,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-24,38,1
+18157422,Live at The Zoo Amphitheatre,Grupo Frontera,Music,2026-07-25,7,The Zoo Amphitheatre,,amphitheater,Oklahoma City,Oklahoma,False,True,False,US,HelloTickets,2026-07-25,36,0
+18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,7,Walmart AMP,,amphitheater,Rogers,Arkansas,False,True,False,US,HelloTickets,2026-07-20,91,5
+18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,7,Walmart AMP,,amphitheater,Rogers,Arkansas,False,True,False,US,HelloTickets,2026-07-21,111,4
+18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,7,Walmart AMP,,amphitheater,Rogers,Arkansas,False,True,False,US,HelloTickets,2026-07-22,149,3
+18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,7,Walmart AMP,,amphitheater,Rogers,Arkansas,False,True,False,US,Ticket Squeeze,2026-07-23,103,2
+18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,7,Walmart AMP,,amphitheater,Rogers,Arkansas,False,True,False,US,Ticket Squeeze,2026-07-24,106,1
+18164862,Turnpike Troubadours with Waylon Wyatt and Lance Roark,Turnpike Troubadours,Music,2026-07-25,7,Walmart AMP,,amphitheater,Rogers,Arkansas,False,True,False,US,Ticket Squeeze,2026-07-25,100,0
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-14,159,11
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-15,165,10
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-16,153,9
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-17,165,8
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-18,168,7
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-19,180,6
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-20,211,5
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-21,216,4
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-22,293,3
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-23,240,2
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-24,148,1
+18206136,Live at Soldier Field,Karol G,Music,2026-07-25,7,Soldier Field,,stadium,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-25,153,0
+17700809,Ariana Grande (Rescheduled from 7/24/26),Ariana Grande,Music,2026-07-26,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,630,1
+17700809,Ariana Grande (Rescheduled from 7/24/26),Ariana Grande,Music,2026-07-26,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,280,0
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-14,314,12
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-15,296,11
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-16,270,10
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-17,248,9
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-18,270,8
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-19,258,7
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-20,263,6
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-21,256,5
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-22,323,4
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-23,236,3
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-24,403,2
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-25,433,1
+17874221,Live at Madison Square Garden,Bon Jovi,Music,2026-07-26,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-26,421,0
+17896999,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-26,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,Ticket Squeeze,2026-07-24,59,2
+17896999,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-26,7,Freedom Mortgage Pavilion,,amphitheater,Camden,New Jersey,True,False,False,US,Ticket Squeeze,2026-07-25,57,1
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-14,107,12
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-15,129,11
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-16,129,10
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-17,129,9
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-18,129,8
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-19,129,7
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-20,129,6
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-21,124,5
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-22,137,4
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-23,96,3
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-24,86,2
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-25,117,1
+17917371,Olivia Dean with Baby Rose,Olivia Dean,Music,2026-07-26,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-26,87,0
+17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-20,40,6
+17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-21,38,5
+17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-22,52,4
+17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-23,37,3
+17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-24,34,2
+17930268,Guns N' Roses with Public Enemy,Guns N' Roses,Music,2026-07-26,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-25,37,1
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-14,117,12
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-15,111,11
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-16,111,10
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-17,105,9
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-18,94,8
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-19,94,7
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-20,94,6
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-21,94,5
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-22,138,4
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-23,96,3
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-24,95,2
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-25,94,1
+17943682,Live at Pinnacle Bank Arena,Megan Moroney,Music,2026-07-26,7,Pinnacle Bank Arena,,arena,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-26,87,0
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,HelloTickets,2026-07-20,35,6
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,HelloTickets,2026-07-21,35,5
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,HelloTickets,2026-07-22,55,4
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-23,41,3
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-24,35,2
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-25,35,1
+18034400,Ne-Yo and Akon,Ne-Yo,Music,2026-07-26,7,The Meadows Music Theatre,,theater,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-26,41,0
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-14,141,12
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-15,148,11
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-16,141,10
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-17,148,9
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-18,148,8
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-19,153,7
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-20,153,6
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-21,158,5
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,HelloTickets,2026-07-22,216,4
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,180,3
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,173,2
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,179,1
+18070619,Live at Daikin Park,Fuerza Regida,Music,2026-07-26,7,Daikin Park,,stadium,Houston,Texas,False,True,False,US,Ticket Squeeze,2026-07-26,190,0
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-14,99,12
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-15,99,11
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-16,99,10
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-17,99,9
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-18,106,8
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-19,138,7
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-20,138,6
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-21,142,5
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,HelloTickets,2026-07-22,207,4
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-23,159,3
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-24,178,2
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-25,178,1
+18157351,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-26,7,United Center,,arena,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-26,182,0
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,HelloTickets,2026-07-20,117,6
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,HelloTickets,2026-07-21,117,5
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,HelloTickets,2026-07-22,157,4
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-23,95,3
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-24,92,2
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-25,86,1
+18175614,sombr with King Princess,Sombr,Music,2026-07-26,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-26,119,0
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-21,43,6
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-22,55,5
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-23,46,4
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-24,49,3
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-25,49,2
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-26,52,1
+17855947,Live at Riverbend Music Center,5 Seconds of Summer,Music,2026-07-27,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-27,55,0
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-14,594,13
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-15,586,12
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-16,594,11
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-17,564,10
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-18,597,9
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-19,559,8
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-20,595,7
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-21,556,6
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-22,749,5
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,HelloTickets,2026-07-23,607,4
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,Ticket Squeeze,2026-07-24,513,3
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,Ticket Squeeze,2026-07-25,466,2
+18046679,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-27,7,Truist Park,,stadium,Atlanta,Georgia,False,True,False,US,Ticket Squeeze,2026-07-26,321,1
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-20,88,7
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-21,79,6
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-22,95,5
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-23,97,4
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-24,112,3
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-25,167,2
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-26,166,1
+18079630,Live at Madison Square Garden,Phish,Music,2026-07-27,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-27,181,0
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-14,289,14
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-15,260,13
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-16,280,12
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-17,280,11
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-18,267,10
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-19,267,9
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-20,267,8
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-21,262,7
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-22,352,6
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-23,267,5
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-24,288,4
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-25,290,3
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-26,271,2
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-27,275,1
+17802489,Live at Madison Square Garden,Rush,Music,2026-07-28,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-28,253,0
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-14,130,14
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-15,130,13
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-16,130,12
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-17,130,11
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-18,130,10
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-19,128,9
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-20,129,8
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-21,118,7
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-22,162,6
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-23,143,5
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-24,143,4
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-25,148,3
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-26,131,2
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-27,148,1
+17878378,AC/DC with The Pretty Reckless,AC/DC,Music,2026-07-28,7,Empower Field at Mile High,,stadium,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-28,112,0
+17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,Ticket Squeeze,2026-07-25,36,3
+17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,Ticket Squeeze,2026-07-26,36,2
+17897295,Train with Barenaked Ladies and Matt Nathanson,Train,Music,2026-07-28,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,Ticket Squeeze,2026-07-27,36,1
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,HelloTickets,2026-07-17,124,11
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,HelloTickets,2026-07-18,124,10
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,HelloTickets,2026-07-19,124,9
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,HelloTickets,2026-07-20,105,8
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,HelloTickets,2026-07-21,105,7
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,HelloTickets,2026-07-22,128,6
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,Ticket Squeeze,2026-07-23,108,5
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,Ticket Squeeze,2026-07-24,106,4
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,Ticket Squeeze,2026-07-25,111,3
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,Ticket Squeeze,2026-07-26,111,2
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,Ticket Squeeze,2026-07-27,115,1
+17947972,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-28,7,KFC Yum! Center,,arena,Louisville,Kentucky,False,True,False,US,Ticket Squeeze,2026-07-28,113,0
+18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,7,PeoplesBank Arena,,arena,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-23,66,5
+18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,7,PeoplesBank Arena,,arena,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-24,72,4
+18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,7,PeoplesBank Arena,,arena,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-25,87,3
+18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,7,PeoplesBank Arena,,arena,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-26,81,2
+18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,7,PeoplesBank Arena,,arena,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-27,79,1
+18035006,Live at PeoplesBank Arena,Billy Strings,Music,2026-07-28,7,PeoplesBank Arena,,arena,Hartford,Connecticut,True,False,False,US,Ticket Squeeze,2026-07-28,81,0
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-14,134,14
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-15,134,13
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-16,134,12
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-17,134,11
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-18,134,10
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-19,134,9
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-20,79,8
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-21,79,7
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-22,106,6
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-23,106,5
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-24,106,4
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,Ticket Squeeze,2026-07-25,103,3
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,Ticket Squeeze,2026-07-26,86,2
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,HelloTickets,2026-07-27,106,1
+18046652,Post Malone with Jelly Roll and Carter Faith,Post Malone,Music,2026-07-28,7,Rice-Eccles Stadium,,stadium,Salt Lake City,Utah,False,False,True,US,Ticket Squeeze,2026-07-28,86,0
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-14,243,14
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-15,228,13
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-16,229,12
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-17,216,11
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-18,226,10
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-19,233,9
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-20,233,8
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-21,244,7
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-22,301,6
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-23,195,5
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-24,195,4
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,247,3
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,208,2
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-27,234,1
+18070180,Tame Impala with Djo,Tame Impala,Music,2026-07-28,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-28,258,0
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-21,55,7
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,HelloTickets,2026-07-22,73,6
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-23,50,5
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-24,51,4
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-25,52,3
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-26,52,2
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-27,52,1
+18070251,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-28,7,Riverbend Music Center,,arena,Cincinnati,Ohio,False,False,False,US,Ticket Squeeze,2026-07-28,42,0
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,HelloTickets,2026-07-21,61,7
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,HelloTickets,2026-07-22,84,6
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-23,66,5
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-24,61,4
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-25,61,3
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-26,66,2
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-27,65,1
+18152733,Benson Boone with Olivia O'Brien,Benson Boone,Music,2026-07-28,7,BOK Center,,arena,Tulsa,Oklahoma,False,True,False,US,Ticket Squeeze,2026-07-28,67,0
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-14,94,14
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-15,94,13
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-16,94,12
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-17,79,11
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-18,83,10
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-19,87,9
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-20,87,8
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-21,87,7
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,HelloTickets,2026-07-22,115,6
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,Ticket Squeeze,2026-07-23,96,5
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,Ticket Squeeze,2026-07-24,96,4
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,Ticket Squeeze,2026-07-25,95,3
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,Ticket Squeeze,2026-07-26,95,2
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,Ticket Squeeze,2026-07-27,126,1
+18157352,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-28,7,CFG Bank Arena,,arena,Baltimore,Maryland,False,True,False,US,Ticket Squeeze,2026-07-28,136,0
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-14,125,15
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-15,111,14
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-16,159,13
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-17,159,12
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-18,172,11
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-19,172,10
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-20,172,9
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-21,172,8
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,HelloTickets,2026-07-22,244,7
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-23,218,6
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-24,221,5
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-25,216,4
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-26,185,3
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-27,204,2
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-28,198,1
+17906860,Live at Target Center,Olivia Dean,Music,2026-07-29,7,Target Center,,arena,Minneapolis,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-29,229,0
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,HelloTickets,2026-07-22,202,7
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-23,161,6
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-24,153,5
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-25,147,4
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-26,136,3
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-27,129,2
+17906914,Parker McCollum with Gary Allan and Josh Abbott Band,Parker McCollum,Music,2026-07-29,7,Red Rocks Amphitheatre,,amphitheater,Morrison,Illinois,False,False,False,US,Ticket Squeeze,2026-07-28,128,1
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,HelloTickets,2026-07-21,59,8
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,HelloTickets,2026-07-22,80,7
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,65,6
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,66,5
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,76,4
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-26,76,3
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-27,62,2
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-28,62,1
+18032305,"Lionel Richie with Earth, Wind & Fire",Lionel Richie,Music,2026-07-29,7,American Airlines Center,,arena,Dallas,Texas,False,True,False,US,Ticket Squeeze,2026-07-29,88,0
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-23,61,6
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-24,61,5
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-25,84,4
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-26,76,3
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-27,68,2
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-28,56,1
+18034304,Live at Northwell Health at Jones Beach Theater,Dave Matthews Band,Music,2026-07-29,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-29,47,0
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-14,256,15
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-15,232,14
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-16,232,13
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-17,232,12
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-18,255,11
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-19,263,10
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-20,249,9
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-21,232,8
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-22,306,7
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-23,195,6
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-24,195,5
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,234,4
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,208,3
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-27,234,2
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-28,215,1
+18070181,Tame Impala with Djo,Tame Impala,Music,2026-07-29,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-29,221,0
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-21,49,8
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-22,112,7
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-23,97,6
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-24,108,5
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-25,108,4
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-26,159,3
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-27,166,2
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-28,156,1
+18079632,Live at Madison Square Garden,Phish,Music,2026-07-29,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-29,209,0
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-23,78,6
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-24,85,5
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-25,87,4
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-26,85,3
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-27,92,2
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-28,81,1
+18085159,Hilary Duff with Jade LeMac,Hilary Duff,Music,2026-07-29,7,FirstBank Amphitheater,,amphitheater,Franklin,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-29,63,0
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-23,167,6
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-24,149,5
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-25,158,4
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-26,138,3
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-27,141,2
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-28,109,1
+18391496,The Smashing Pumpkins (18+),The Smashing Pumpkins,Music,2026-07-29,7,Riviera Theatre - Chicago,,theater,Chicago,Illinois,False,False,False,US,Ticket Squeeze,2026-07-29,143,0
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-14,301,16
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-15,304,15
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-16,304,14
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-17,296,13
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-18,281,12
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-19,240,11
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-20,266,10
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-21,252,9
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,HelloTickets,2026-07-22,349,8
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-23,270,7
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-24,258,6
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-25,276,5
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-26,283,4
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-27,271,3
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-28,280,2
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-29,260,1
+17802491,Live at Madison Square Garden,Rush,Music,2026-07-30,7,Madison Square Garden,,arena,New York,New York,True,False,False,US,Ticket Squeeze,2026-07-30,293,0
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,HelloTickets,2026-07-23,33,7
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,HelloTickets,2026-07-24,33,6
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,HelloTickets,2026-07-25,33,5
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,HelloTickets,2026-07-26,33,4
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,HelloTickets,2026-07-27,33,3
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,Ticket Squeeze,2026-07-28,30,2
+17938917,Evanescence with Spiritbox and Nova Twins,Evanescence,Music,2026-07-30,7,Blossom Music Center,,arena,Cuyahoga Falls,Ohio,False,False,False,US,Ticket Squeeze,2026-07-29,30,1
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-14,134,16
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-15,134,15
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-16,134,14
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-17,134,13
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-18,134,12
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-19,110,11
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-20,110,10
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-21,110,9
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-22,148,8
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,114,7
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,96,6
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,92,5
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-26,131,4
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-27,113,3
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,HelloTickets,2026-07-28,159,2
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-29,142,1
+17947974,"Forrest Frank with Tori Kelly, Cory Asbury, and The Figs",Forrest Frank,Music,2026-07-30,7,Moody Center ATX,,arena,Austin,Texas,False,True,False,US,Ticket Squeeze,2026-07-30,168,0
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-14,427,16
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-15,510,15
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-16,510,14
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-17,449,13
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-18,449,12
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-19,465,11
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-20,398,10
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-21,425,9
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-22,628,8
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,534,7
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,512,6
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,403,5
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-26,370,4
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-27,370,3
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-28,370,2
+18046678,Noah Kahan with Gigi Perez,Noah Kahan,Music,2026-07-30,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-29,304,1
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-14,51,16
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-15,51,15
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-16,51,14
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-17,51,13
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-18,51,12
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-19,52,11
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-20,58,10
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-21,57,9
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-22,76,8
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-23,64,7
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-24,65,6
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,65,5
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,70,4
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-27,77,3
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-28,75,2
+18050054,"Tim McGraw with 49 Winchester, The Chicks, Lady A and more",Tim McGraw,Music,2026-07-30,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-29,61,1
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-24,136,6
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-25,129,5
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-26,134,4
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-27,134,3
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-28,134,2
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-29,130,1
+18070256,Hilary Duff with La Roux and Jade LeMac,Hilary Duff,Music,2026-07-30,7,Ascend Amphitheater,,amphitheater,Nashville,Tennessee,False,True,False,US,Ticket Squeeze,2026-07-30,127,0
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-14,50,16
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-15,50,15
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-16,50,14
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-17,50,13
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-18,50,12
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-19,56,11
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-20,56,10
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-21,66,9
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-22,87,8
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,67,7
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,65,6
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,55,5
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-26,55,4
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-27,46,3
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,HelloTickets,2026-07-28,52,2
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-29,56,1
+18076425,Shinedown with From Ashes to New,Shinedown,Music,2026-07-30,7,United Supermarkets Arena,,arena,Lubbock,Texas,False,True,False,US,Ticket Squeeze,2026-07-30,56,0
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-23,51,7
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-24,50,6
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-25,56,5
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-26,56,4
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-27,56,3
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-28,55,2
+18085599,The Red Clay Strays with The Revivalists,The Red Clay Strays,Music,2026-07-30,7,Merriweather Post Pavilion,,amphitheater,Columbia,South Carolina,False,True,False,US,Ticket Squeeze,2026-07-29,53,1
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-14,173,16
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-15,173,15
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-16,151,14
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-17,151,13
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-18,158,12
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-19,158,11
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-20,157,10
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-21,157,9
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-22,211,8
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-23,151,7
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-24,157,6
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-25,149,5
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-26,143,4
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-27,150,3
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-28,142,2
+18086606,Jelly Roll with Justin Moore and Special Guest Ashley Cooke,Jelly Roll,Music,2026-07-30,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-29,124,1
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-23,92,7
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-24,85,6
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-25,85,5
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-26,85,4
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-27,81,3
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-28,79,2
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-29,72,1
+18095416,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-30,7,Cascades Amphitheater,,amphitheater,Ridgefield,Washington,False,False,True,US,Ticket Squeeze,2026-07-30,82,0
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-23,53,7
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-24,55,6
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-25,98,5
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-26,90,4
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-27,79,3
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-28,66,2
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-29,66,1
+18128351,Lil Wayne with 2 Chainz,Lil Wayne,Music,2026-07-30,7,Hollywood Casino Amphitheatre - MO,,amphitheater,Maryland Heights,Missouri,False,False,False,US,Ticket Squeeze,2026-07-30,59,0
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-16,118,14
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-17,125,13
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-18,110,12
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-19,104,11
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-20,102,10
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-21,59,9
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,HelloTickets,2026-07-22,86,8
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-23,62,7
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-24,62,6
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-25,62,5
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-26,62,4
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-27,118,3
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-28,123,2
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-29,143,1
+18152594,Benson Boone with Ashe,Benson Boone,Music,2026-07-30,7,Ball Arena,,arena,Denver,Colorado,False,False,True,US,Ticket Squeeze,2026-07-30,149,0
+18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,7,Rio Rancho Events Center,,arena,Rio Rancho,New Mexico,False,False,True,US,Ticket Squeeze,2026-07-25,105,5
+18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,7,Rio Rancho Events Center,,arena,Rio Rancho,New Mexico,False,False,True,US,Ticket Squeeze,2026-07-26,112,4
+18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,7,Rio Rancho Events Center,,arena,Rio Rancho,New Mexico,False,False,True,US,Ticket Squeeze,2026-07-27,111,3
+18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,7,Rio Rancho Events Center,,arena,Rio Rancho,New Mexico,False,False,True,US,Ticket Squeeze,2026-07-28,106,2
+18154889,Live at Rio Rancho Events Center,Grupo Frontera,Music,2026-07-30,7,Rio Rancho Events Center,,arena,Rio Rancho,New Mexico,False,False,True,US,Ticket Squeeze,2026-07-29,106,1
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-14,176,17
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-15,180,16
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-16,175,15
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-17,175,14
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-18,164,13
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-19,160,12
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-20,164,11
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-21,164,10
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,HelloTickets,2026-07-22,221,9
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-23,236,8
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-24,236,7
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-25,243,6
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-26,251,5
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-27,230,4
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-28,234,3
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-29,193,2
+17873142,"Morgan Wallen with Brooks & Dunn, Hudson Westbrook, and Blake Whiten",Morgan Wallen,Music,2026-07-31,7,Lincoln Financial Field,,stadium,Philadelphia,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-30,258,1
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-25,113,6
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-26,123,5
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-27,152,4
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,HelloTickets,2026-07-28,190,3
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-29,130,2
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-30,155,1
+17890594,Rod Stewart with Richard Marx,Rod Stewart,Music,2026-07-31,7,Northwell Health at Jones Beach Theater,,theater,Wantagh,New York,True,False,False,US,Ticket Squeeze,2026-07-31,148,0
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-14,149,17
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-15,157,16
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-16,152,15
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-17,127,14
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-18,141,13
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-19,140,12
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-20,149,11
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-21,141,10
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,HelloTickets,2026-07-22,166,9
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-23,143,8
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-24,143,7
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-25,143,6
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-26,125,5
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-27,132,4
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-28,130,3
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-29,123,2
+17930428,Zach Bryan with Ryan Bingham & the Texas Gentlemen and Fey Fili,Zach Bryan,Music,2026-07-31,7,SnapDragon Stadium,,stadium,San Diego,California,False,False,True,US,Ticket Squeeze,2026-07-30,123,1
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-20,75,11
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-21,73,10
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,HelloTickets,2026-07-22,98,9
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-23,91,8
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-24,86,7
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-25,84,6
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-26,76,5
+18010382,Switchbacks Entertainment and 107.9 KBPI Present Shinedown,Shinedown,Music,2026-07-31,7,Weidner Field,,stadium,Colorado Springs,Colorado,False,False,True,US,Ticket Squeeze,2026-07-27,76,4
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-14,159,17
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-15,159,16
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-16,159,15
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-17,159,14
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-18,159,13
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-19,159,12
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-20,159,11
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-21,94,10
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,HelloTickets,2026-07-22,117,9
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,103,8
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,107,7
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,116,6
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-26,118,5
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-27,118,4
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-28,118,3
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-29,119,2
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-30,109,1
+18070624,Live at Globe Life Field,Fuerza Regida,Music,2026-07-31,7,Globe Life Field,,theater,Arlington,Texas,False,True,False,US,Ticket Squeeze,2026-07-31,144,0
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-18,43,13
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-19,43,12
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-20,48,11
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-21,48,10
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-22,64,9
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-23,48,8
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-24,45,7
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,45,6
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,45,5
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-27,50,4
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-28,57,3
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-29,60,2
+18079662,Live at Fenway Park,Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-30,62,1
+18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,7,Ford Idaho Center,,arena,Nampa,Idaho,False,False,True,US,Ticket Squeeze,2026-07-24,276,7
+18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,7,Ford Idaho Center,,arena,Nampa,Idaho,False,False,True,US,Ticket Squeeze,2026-07-25,273,6
+18095417,"Jason Aldean with Chase Matthew, Mackenzie Carpenter and Dee Jay Silver",Jason Aldean,Music,2026-07-31,7,Ford Idaho Center,,arena,Nampa,Idaho,False,False,True,US,Ticket Squeeze,2026-07-27,287,4
+18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,45,6
+18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,45,5
+18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-27,50,4
+18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-28,57,3
+18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-29,60,2
+18095546,Phish - 2 Day Pass (7/31 - 8/1),Phish,Music,2026-07-31,7,Fenway Park,,stadium,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-30,62,1
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-14,63,17
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-15,63,16
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-16,63,15
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-17,63,14
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-18,63,13
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-19,63,12
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-20,95,11
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-21,80,10
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,HelloTickets,2026-07-22,107,9
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-23,85,8
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-24,85,7
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-25,85,6
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-26,104,5
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-27,99,4
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-28,99,3
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-29,73,2
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-30,65,1
+18114032,Live at Mortgage Matchup Center,Grupo Frontera,Music,2026-07-31,7,Mortgage Matchup Center,,arena,Phoenix,Arizona,False,False,True,US,Ticket Squeeze,2026-07-31,67,0
+18140174,Turnpike Troubadours with Muscadine Bloodline and Dexter and The Moonrocks,Turnpike Troubadours,Music,2026-07-31,7,Everwise Amphitheater at White River State Park,,amphitheater,Indianapolis,Indiana,False,False,False,US,Ticket Squeeze,2026-07-26,113,5
+18140174,Turnpike Troubadours with Muscadine Bloodline and Dexter and The Moonrocks,Turnpike Troubadours,Music,2026-07-31,7,Everwise Amphitheater at White River State Park,,amphitheater,Indianapolis,Indiana,False,False,False,US,Ticket Squeeze,2026-07-29,125,2
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-14,98,17
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-15,98,16
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-16,98,15
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-17,98,14
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-18,98,13
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-19,98,12
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-20,98,11
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-21,94,10
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-22,124,9
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-23,102,8
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-24,104,7
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-25,117,6
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-26,116,5
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-27,114,4
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-28,125,3
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-29,127,2
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,Ticket Squeeze,2026-07-30,129,1
+18157355,Daniel Caesar with Faye Webster,Daniel Caesar,Music,2026-07-31,7,TD Garden,,arena,Boston,Massachusetts,True,False,False,US,HelloTickets,2026-07-31,151,0
