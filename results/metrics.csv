@@ -2,4 +2,4 @@ model,rows,MAE ($),MAE (% change),RMSE (% change),R2,direction right (when price
 Baseline (no change),61997,5.7224,5.9318,16.0606,-0.001,0.0,1.0
 Linear Regression,61997,7.1092,6.9851,15.4089,0.0786,0.583,1.1776
 Random Forest,61997,6.338,6.2804,14.2103,0.2163,0.6107,1.0588
-Gradient Boosting,61997,6.3626,6.3515,14.0756,0.2311,0.6174,1.0708
+Gradient Boosting,61997,6.361,6.3435,14.0462,0.2343,0.6155,1.0694
