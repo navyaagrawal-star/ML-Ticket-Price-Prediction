@@ -1,0 +1,115 @@
+event_id,promoter,act,category,event_date,event_month,venue,venue_size,venue_type,city,state,region_northeast,region_south,region_west,country,marketplace,date_recorded,lowest_price_usd,days_before_event
+18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,7,Selena Auditorium At the American Bank Center,,theater,Corpus Christi,Texas,False,True,False,US,HelloTickets,2026-07-21,38,4
+18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,7,Selena Auditorium At the American Bank Center,,theater,Corpus Christi,Texas,False,True,False,US,HelloTickets,2026-07-22,52,3
+18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,7,Selena Auditorium At the American Bank Center,,theater,Corpus Christi,Texas,False,True,False,US,Ticket Squeeze,2026-07-23,41,2
+18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,7,Selena Auditorium At the American Bank Center,,theater,Corpus Christi,Texas,False,True,False,US,Ticket Squeeze,2026-07-24,28,1
+18129631,Live at Selena Auditorium At the American Bank Center,George Lopez,Comedy,2026-07-25,7,Selena Auditorium At the American Bank Center,,theater,Corpus Christi,Texas,False,True,False,US,Ticket Squeeze,2026-07-25,34,0
+18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,7,The Venue at Thunder Valley Casino Resort,,casino/hotel,Lincoln,Nebraska,False,False,False,US,HelloTickets,2026-07-22,231,3
+18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,7,The Venue at Thunder Valley Casino Resort,,casino/hotel,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-23,193,2
+18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,7,The Venue at Thunder Valley Casino Resort,,casino/hotel,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-24,191,1
+18283003,Live at The Venue at Thunder Valley Casino Resort,Bill Burr,Comedy,2026-07-25,7,The Venue at Thunder Valley Casino Resort,,casino/hotel,Lincoln,Nebraska,False,False,False,US,Ticket Squeeze,2026-07-25,176,0
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-14,53,16
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-15,53,15
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-16,53,14
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-17,53,13
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-18,53,12
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-19,53,11
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-20,53,10
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-21,52,9
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-22,70,8
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-23,47,7
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-24,60,6
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-25,60,5
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-26,54,4
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-27,54,3
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-28,54,2
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-29,54,1
+17963414,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-30,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-30,61,0
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-14,75,16
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-15,75,15
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-16,75,14
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-17,69,13
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-18,69,12
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-19,51,11
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-20,51,10
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-21,51,9
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-22,95,8
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-23,76,7
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-24,61,6
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,HelloTickets,2026-07-25,76,5
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-26,74,4
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-27,88,3
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-28,87,2
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-29,100,1
+18034917,Live at Pacific Amphitheatre,Trevor Noah,Comedy,2026-07-30,7,Pacific Amphitheatre,,amphitheater,Costa Mesa,California,False,False,True,US,Ticket Squeeze,2026-07-30,74,0
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,HelloTickets,2026-07-21,37,9
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,HelloTickets,2026-07-22,83,8
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-23,66,7
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-24,65,6
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-25,65,5
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-26,65,4
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-27,53,3
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-28,46,2
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-29,33,1
+18157537,Live at The Midland Theatre - MO,Max Amini,Comedy,2026-07-30,7,The Midland Theatre - MO,,theater,Kansas City,Missouri,False,False,False,US,Ticket Squeeze,2026-07-30,53,0
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,HelloTickets,2026-07-21,210,9
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,HelloTickets,2026-07-22,171,8
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,HelloTickets,2026-07-23,171,7
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-24,162,6
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-25,162,5
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-26,139,4
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-27,139,3
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-28,168,2
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-29,168,1
+18194549,Live at The Mountain Winery - Saratoga,Bill Burr,Comedy,2026-07-30,7,The Mountain Winery - Saratoga,,other,Saratoga,California,False,False,True,US,Ticket Squeeze,2026-07-30,168,0
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-14,37,17
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-15,37,16
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-16,37,15
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-17,37,14
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-18,37,13
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-19,40,12
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-20,38,11
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-21,34,10
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-22,45,9
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-23,26,8
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-24,24,7
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-25,19,6
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-26,13,5
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,HelloTickets,2026-07-27,49,4
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-28,46,3
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-29,40,2
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-30,40,1
+17711155,Live at PPG Paints Arena,Nate Bargatze,Comedy,2026-07-31,7,PPG Paints Arena,,arena,Pittsburgh,Pennsylvania,True,False,False,US,Ticket Squeeze,2026-07-31,34,0
+18020566,Penn & Teller with Mike Jones,Penn & Teller,Comedy,2026-07-31,7,Penn and Teller Theater at Rio Las Vegas,,theater,Las Vegas,Nevada,False,False,True,US,Ticket Squeeze,2026-07-29,99,2
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-14,35,17
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-15,35,16
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-16,30,15
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-17,28,14
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-18,28,13
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-19,23,12
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-20,26,11
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-21,25,10
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,HelloTickets,2026-07-22,33,9
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-23,25,8
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-24,23,7
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-25,28,6
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-26,29,5
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-27,29,4
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-28,27,3
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-29,32,2
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-30,30,1
+18078499,Live at Albany Med Health System at SPAC,John Mulaney,Comedy,2026-07-31,7,Albany Med Health System at SPAC,,other,Saratoga Springs,New York,True,False,False,US,Ticket Squeeze,2026-07-31,25,0
+18117272,Live at DECC Symphony Hall,Killers of Kill Tony,Comedy,2026-07-31,7,DECC Symphony Hall,,theater,Duluth,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-25,82,6
+18117272,Live at DECC Symphony Hall,Killers of Kill Tony,Comedy,2026-07-31,7,DECC Symphony Hall,,theater,Duluth,Minnesota,False,False,False,US,Ticket Squeeze,2026-07-26,82,5
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,HelloTickets,2026-07-18,135,13
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,HelloTickets,2026-07-19,135,12
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,HelloTickets,2026-07-20,126,11
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,HelloTickets,2026-07-21,126,10
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,HelloTickets,2026-07-22,169,9
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-23,132,8
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-24,132,7
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-25,132,6
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-26,132,5
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-27,132,4
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-28,132,3
+18159156,Live at Treasure Island Resort and Casino,Gabriel Iglesias,Comedy,2026-07-31,7,Treasure Island Resort and Casino,,casino/hotel,Welch,West Virginia,False,True,False,US,Ticket Squeeze,2026-07-29,132,2
