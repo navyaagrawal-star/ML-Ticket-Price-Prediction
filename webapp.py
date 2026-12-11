@@ -5,6 +5,9 @@ import math
 from datetime import date, timedelta
 from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "navya_files" / "models" / "price_model.joblib"
+
 st.set_page_config(
     page_title="Ticket Price Predictor + Buy/Wait Recommendation Engine",
     page_icon="$",
@@ -273,12 +276,10 @@ days_until_event = st.number_input(
 
 @st.cache_resource
 def load_model():
-    project_root = Path(__file__).resolve().parent.parent
-    model_path = project_root / "navya_files" / "models" / "price_model.joblib"
-    if not model_path.exists():
-        raise FileNotFoundError(f"Prediction model not found: {model_path}")
+    if not MODEL_PATH.exists():
+        raise FileNotFoundError(f"Prediction model not found: {MODEL_PATH}")
 
-    model_bundle = joblib.load(model_path)
+    model_bundle = joblib.load(MODEL_PATH)
     if not isinstance(model_bundle, dict) or "model" not in model_bundle:
         raise ValueError("The prediction model bundle is missing the 'model' entry.")
     if "features" not in model_bundle:
