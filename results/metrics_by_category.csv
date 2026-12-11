@@ -1,0 +1,9 @@
+model,rows,MAE ($),MAE (% change),RMSE (% change),R2,direction right (when price moved),category
+Baseline (no change),7368,4.8046,5.7455,15.1549,-0.0038,0.0,Comedy
+Gradient Boosting,7368,5.5539,6.3722,14.6923,0.0566,0.629,Comedy
+Baseline (no change),30899,6.5495,6.2893,17.3719,-0.0006,0.0,Music
+Gradient Boosting,30899,7.2408,6.6333,14.78,0.2757,0.6093,Music
+Baseline (no change),13635,5.1208,6.3354,14.9064,-0.0056,0.0,Sports
+Gradient Boosting,13635,5.6029,6.7195,13.0882,0.2247,0.6252,Sports
+Baseline (no change),10095,4.6732,4.4282,13.8802,-0.0006,0.0,Theater
+Gradient Boosting,10095,5.291,4.9769,12.6171,0.1732,0.6291,Theater
