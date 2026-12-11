@@ -363,7 +363,13 @@ def check_days_before(df):
 #----------------------------------------------------------------------------------
 # Keep a log of your changes here:
 
-#
+## theater-2026-07: 374 rows, 61 events. No duplicates, no $0/negative prices, days_before_event all correct.
+# Max price $344 (Absinthe, Las Vegas), valid, kept.
+# venue_size missing for 301/374 rows; propose dropping as a model feature (use proxies instead).
+# Fixed transform.py crash when a region is missing from a file (categorical regions).
+# Fixed state lookup: duplicate city names picked the wrong state (e.g. Las Vegas -> New Mexico,
+#   Boston -> Virginia). Now uses the most populous match, and only US events get a state.
+# date_recorded was stored as text; converted to datetime in transform.py.
 #
 #
 #
